@@ -1,7 +1,7 @@
-import TrekBot from "./components/molecules/TrekBot";
+import AppShell from "./components/organisms/AppShell";
 
 const App = () => {
-  return <TrekBot />;
+  return <AppShell />;
 };
 
 export default App;

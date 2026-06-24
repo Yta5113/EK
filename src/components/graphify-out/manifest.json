@@ -1,0 +1,17 @@
+{
+  "molecules/TrekBot/TrekBot.jsx": {
+    "mtime": 1781175621.137161,
+    "ast_hash": "9deb79bea013a4d84987fcbe7586c74b",
+    "semantic_hash": "9deb79bea013a4d84987fcbe7586c74b"
+  },
+  "molecules/TrekBot/index.js": {
+    "mtime": 1781173930.0,
+    "ast_hash": "0cd4dbbf8e3c67cdb98f8b1aff738fde",
+    "semantic_hash": "0cd4dbbf8e3c67cdb98f8b1aff738fde"
+  },
+  "molecules/TrekBot/resource-map.js": {
+    "mtime": 1781685845.571997,
+    "ast_hash": "68b329da9893e34099c7d8ad5cb9c940",
+    "semantic_hash": "68b329da9893e34099c7d8ad5cb9c940"
+  }
+}

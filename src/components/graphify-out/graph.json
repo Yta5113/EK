@@ -1,0 +1,139 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "TrekBot.jsx",
+      "file_type": "code",
+      "source_file": "molecules/TrekBot/TrekBot.jsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 0,
+      "norm_label": "trekbot.jsx",
+      "id": "trekbot_trekbot",
+      "community_name": "Community 0"
+    },
+    {
+      "label": "INITIAL_MESSAGES",
+      "file_type": "code",
+      "source_file": "molecules/TrekBot/TrekBot.jsx",
+      "source_location": "L7",
+      "_origin": "ast",
+      "community": 0,
+      "norm_label": "initial_messages",
+      "id": "trekbot_trekbot_initial_messages",
+      "community_name": "Community 0"
+    },
+    {
+      "label": "SUGGESTED_QUESTIONS",
+      "file_type": "code",
+      "source_file": "molecules/TrekBot/TrekBot.jsx",
+      "source_location": "L15",
+      "_origin": "ast",
+      "community": 0,
+      "norm_label": "suggested_questions",
+      "id": "trekbot_trekbot_suggested_questions",
+      "community_name": "Community 0"
+    },
+    {
+      "label": "createMessage()",
+      "file_type": "code",
+      "source_file": "molecules/TrekBot/TrekBot.jsx",
+      "source_location": "L24",
+      "_origin": "ast",
+      "community": 0,
+      "norm_label": "createmessage()",
+      "id": "trekbot_trekbot_createmessage",
+      "community_name": "Community 0"
+    },
+    {
+      "label": "TrekBot()",
+      "file_type": "code",
+      "source_file": "molecules/TrekBot/TrekBot.jsx",
+      "source_location": "L30",
+      "_origin": "ast",
+      "community": 0,
+      "norm_label": "trekbot()",
+      "id": "trekbot_trekbot_trekbot",
+      "community_name": "Community 0"
+    },
+    {
+      "label": "index.js",
+      "file_type": "code",
+      "source_file": "molecules/TrekBot/index.js",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 0,
+      "norm_label": "index.js",
+      "id": "trekbot_index",
+      "community_name": "Community 0"
+    },
+    {
+      "label": "resource-map.js",
+      "file_type": "code",
+      "source_file": "molecules/TrekBot/resource-map.js",
+      "source_location": "L1",
+      "_origin": "ast",
+      "community": 1,
+      "norm_label": "resource-map.js",
+      "id": "trekbot_resource_map",
+      "community_name": "Community 1"
+    }
+  ],
+  "links": [
+    {
+      "relation": "re_exports",
+      "context": "export",
+      "confidence": "EXTRACTED",
+      "source_file": "molecules/TrekBot/index.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "trekbot_index",
+      "target": "trekbot_trekbot"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "molecules/TrekBot/TrekBot.jsx",
+      "source_location": "L24",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "trekbot_trekbot",
+      "target": "trekbot_trekbot_createmessage"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "molecules/TrekBot/TrekBot.jsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "trekbot_trekbot",
+      "target": "trekbot_trekbot_initial_messages"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "molecules/TrekBot/TrekBot.jsx",
+      "source_location": "L15",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "trekbot_trekbot",
+      "target": "trekbot_trekbot_suggested_questions"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "molecules/TrekBot/TrekBot.jsx",
+      "source_location": "L30",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "trekbot_trekbot",
+      "target": "trekbot_trekbot_trekbot"
+    }
+  ],
+  "hyperedges": [],
+  "built_at_commit": "13cc5e279ff3d1ced19761faa5fc9d7275b19b0b"
+}

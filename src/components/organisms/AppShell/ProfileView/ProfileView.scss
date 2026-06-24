@@ -1,0 +1,63 @@
+.profile-view {
+  &__header {
+    margin-bottom: 24px;
+
+    h1 {
+      margin: 0;
+      font-size: 40px;
+    }
+  }
+
+  &__eyebrow {
+    margin: 0 0 8px;
+    color: #d71920;
+    font-weight: 800;
+    letter-spacing: 2px;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+  }
+
+  &__card {
+    background: #ffffff;
+    border-radius: 20px;
+    border: 1px solid #e3e3e3;
+    padding: 24px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.06);
+
+    h3 {
+      margin: 0 0 10px;
+    }
+
+    p {
+      color: #666;
+      margin: 0 0 10px;
+    }
+
+    strong {
+      color: #202020;
+    }
+
+    &--main {
+      grid-column: span 2;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+  }
+
+  &__avatar {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    background: #d71920;
+    color: #ffffff;
+    display: grid;
+    place-items: center;
+    font-size: 24px;
+    font-weight: 800;
+  }
+}
