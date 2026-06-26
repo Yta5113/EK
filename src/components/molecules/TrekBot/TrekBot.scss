@@ -1,28 +1,23 @@
 .trek-bot-popup {
-
   position: fixed;
-
-  right: max(28px, calc((100vw - 1180px) / 2 + 28px));
-
+  right: max(16px, calc((100vw - 430px) / 2 + 16px));
   bottom: 28px;
-
   z-index: 1000;
 
-
   &__launcher {
-    height: 56px;
+    height: 50px;
     border: none;
     border-radius: 999px;
-    background: linear-gradient(135deg, #d71920, #9f1118);
+    background: #d71920;
     color: #ffffff;
-    padding: 0 22px;
+    padding: 0 18px;
     display: flex;
     align-items: center;
     gap: 10px;
-    font-size: 15px;
+    font-size: 14px;
     font-weight: 900;
     cursor: pointer;
-    box-shadow: 0 18px 36px rgba(215, 25, 32, 0.32);
+    box-shadow: 0 18px 36px rgba(215, 25, 32, 0.28);
 
     &:hover {
       transform: translateY(-2px);
@@ -215,10 +210,12 @@
       cursor: not-allowed;
     }
   }
-  @media (max-width: 768px) {
+}
+
+@media (max-width: 768px) {
   .trek-bot-popup {
     right: 16px;
-    bottom: 16px;
+    bottom: 92px;
 
     &__launcher {
       height: 52px;
@@ -274,5 +271,4 @@
       font-size: 13px;
     }
   }
-}
 }

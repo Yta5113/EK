@@ -1,92 +1,223 @@
 .app-shell {
+  --color-bg: #f5f5f5;
+  --color-surface: #ffffff;
+  --color-surface-soft: #f7f7f7;
+  --color-text: #202020;
+  --color-muted: #666666;
+  --color-border: #e4e4e4;
+  --color-red: #d71920;
+
   min-height: 100vh;
-  background: #f4f5f7;
-  color: #202020;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: Arial, Helvetica, sans-serif;
+  transition: background 0.2s ease, color 0.2s ease;
+
+  &--dark {
+    --color-bg: #050505;
+    --color-surface: #2b2a2a;
+    --color-surface-soft: #18181b;
+    --color-text: #ffffff;
+    --color-muted: #a5a5a5;
+    --color-border: rgba(255, 255, 255, 0.1);
+
+    background:
+      radial-gradient(circle at top left, rgba(215, 25, 32, 0.18), transparent 30%),
+      #050505;
+  }
+
+  &--light {
+    --color-bg: #f4f4f4;
+    --color-surface: #ffffff;
+    --color-surface-soft: #f7f7f7;
+    --color-text: #202020;
+    --color-muted: #666666;
+    --color-border: #e4e4e4;
+  }
 
   &__header {
-    height: 76px;
-    background: #2b2b2b;
+    max-width: 1180px;
+    margin: 0 auto;
+    min-height: 82px;
+    padding: 18px 28px;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 0 36px;
+    gap: 18px;
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: rgba(17, 17, 19, 0.92);
+    backdrop-filter: blur(14px);
+  }
+
+  &--light &__header {
+    background: rgba(255, 255, 255, 0.92);
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  &__brand {
+    display: flex;
+    align-items: center;
+    gap: 16px;
   }
 
   &__logo {
-    background: #d71920;
+    background: var(--color-red);
     color: #ffffff;
-    font-size: 28px;
-    font-weight: 800;
-    letter-spacing: 2px;
+    font-size: 24px;
+    font-weight: 900;
+    letter-spacing: 4px;
     padding: 12px 18px;
+  }
+
+  &__greeting {
+    margin: 0;
+    color: var(--color-text);
+    font-size: 18px;
+    font-weight: 900;
+  }
+
+  &__subtext {
+    margin: 4px 0 0;
+    color: var(--color-muted);
+    font-size: 13px;
   }
 
   &__nav {
     display: flex;
-    gap: 12px;
+    gap: 10px;
   }
 
-  &__nav-button {
-    border: none;
-    background: transparent;
-    color: #ffffff;
-    font-size: 15px;
-    font-weight: 700;
+  &__nav-button,
+  &__theme-button {
+    border: 1px solid var(--color-border);
+    background: var(--color-surface-soft);
+    color: var(--color-text);
+    border-radius: 999px;
+    padding: 10px 16px;
+    font-size: 14px;
+    font-weight: 900;
     cursor: pointer;
-    padding: 10px 14px;
-    border-radius: 10px;
 
     &:hover {
-      background: rgba(255, 255, 255, 0.12);
+      border-color: var(--color-red);
     }
 
     &--active {
-      background: #d71920;
+      background: var(--color-red);
+      border-color: var(--color-red);
+      color: #ffffff;
     }
+  }
+
+  &__actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  &__profile-button {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    border: 1px solid var(--color-border);
+    background: var(--color-surface-soft);
+    color: var(--color-text);
+    font-size: 13px;
+    font-weight: 900;
+    cursor: pointer;
   }
 
   &__content {
     max-width: 1180px;
     margin: 0 auto;
-    padding: 36px 28px 100px;
+    padding: 42px 28px 120px;
   }
 
-  @media (max-width: 768px) {
-  .app-shell {
-    min-height: 100vh;
-    background: #f5f5f5;
+  &__bottom-nav {
+    display: none;
+  }
+}
 
+@media (max-width: 768px) {
+  .app-shell {
     &__header {
-      height: 68px;
-      padding: 0 16px;
+      max-width: 430px;
+      min-height: 88px;
+      padding: 20px 18px 12px;
     }
 
     &__logo {
-      font-size: 22px;
-      padding: 10px 14px;
-      letter-spacing: 2px;
+      display: none;
     }
 
     &__nav {
-      gap: 8px;
+      display: none;
     }
 
-    &__nav-button {
-      font-size: 13px;
+    &__theme-button {
       padding: 8px 12px;
+      font-size: 12px;
     }
 
     &__profile-button {
       width: 36px;
       height: 36px;
-      font-size: 13px;
     }
 
     &__content {
+      max-width: 430px;
+      padding: 18px 16px 120px;
+      overflow-x: hidden;
+    }
+
+    &__bottom-nav {
+      position: fixed;
+      left: 50%;
+      bottom: 0;
+      transform: translateX(-50%);
       width: 100%;
-      padding: 24px 16px 100px;
-      box-sizing: border-box;
+      max-width: 430px;
+      height: 78px;
+      padding: 10px 18px 18px;
+      background: rgba(11, 11, 13, 0.96);
+      backdrop-filter: blur(16px);
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      z-index: 80;
+    }
+
+    &--light &__bottom-nav {
+      background: rgba(255, 255, 255, 0.96);
+      border-top: 1px solid var(--color-border);
+    }
+
+    &__bottom-button {
+      border: none;
+      background: transparent;
+      color: var(--color-muted);
+      font-size: 11px;
+      font-weight: 800;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      gap: 4px;
+
+      span {
+        font-size: 18px;
+      }
+
+      &:disabled {
+        opacity: 0.35;
+        cursor: not-allowed;
+      }
+
+      &--active {
+        color: var(--color-red);
+      }
     }
   }
-}
 }
