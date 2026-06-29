@@ -5,6 +5,7 @@ import {
   TREKBOT_TEXT,
 } from "../../../data/resourceMap";
 import "./TrekBot.scss";
+import { sendTrekBotMessage } from "../../../services/trekBotService";
 
 const TrekBot = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -50,18 +51,13 @@ const TrekBot = () => {
     setIsLoading(true);
 
     try {
-      const response = await fetch("http://localhost:8000/chat", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify({
-          message: messageToSend,
-          history: messages,
-        }),
-      });
+      const data = await sendTrekBotMessage({
 
-      const data = await response.json();
+  message: userText,
+
+  history: messages,
+
+});
 
       const assistantMessage = {
         id: crypto.randomUUID(),
