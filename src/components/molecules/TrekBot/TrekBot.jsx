@@ -34,52 +34,49 @@ const TrekBot = () => {
   };
 
   const handleSendMessage = async (suggestedQuestion) => {
-    const messageToSend = suggestedQuestion || inputValue;
+  const messageToSend = suggestedQuestion || inputValue;
 
-    if (messageToSend.trim() === "") {
-      return;
-    }
+  if (messageToSend.trim() === "") {
+    return;
+  }
 
-    const userMessage = {
+  const userMessage = {
+    id: crypto.randomUUID(),
+    sender: "user",
+    text: messageToSend,
+  };
+
+  setMessages((previousMessages) => [...previousMessages, userMessage]);
+  setInputValue("");
+  setIsLoading(true);
+
+  try {
+    const data = await sendTrekBotMessage({
+      message: messageToSend,
+      history: [...messages, userMessage],
+    });
+
+    const assistantMessage = {
       id: crypto.randomUUID(),
-      sender: "user",
-      text: messageToSend,
+      sender: "assistant",
+      text: data.reply || ERROR_MESSAGES.notFound,
     };
 
-    setMessages((previousMessages) => [...previousMessages, userMessage]);
-    setInputValue("");
-    setIsLoading(true);
+    setMessages((previousMessages) => [
+      ...previousMessages,
+      assistantMessage,
+    ]);
+  } catch {
+    const errorMessage = {
+      id: crypto.randomUUID(),
+      sender: "assistant",
+      text: ERROR_MESSAGES.backendConnection,
+    };
 
-    try {
-      const data = await sendTrekBotMessage({
-
-  message: userText,
-
-  history: messages,
-
-});
-
-      const assistantMessage = {
-        id: crypto.randomUUID(),
-        sender: "assistant",
-        text: data.reply || ERROR_MESSAGES.notFound,
-      };
-
-      setMessages((previousMessages) => [
-        ...previousMessages,
-        assistantMessage,
-      ]);
-    } catch {
-      const errorMessage = {
-        id: crypto.randomUUID(),
-        sender: "assistant",
-        text: ERROR_MESSAGES.backendConnection,
-      };
-
-      setMessages((previousMessages) => [...previousMessages, errorMessage]);
-    } finally {
-      setIsLoading(false);
-    }
+    setMessages((previousMessages) => [...previousMessages, errorMessage]);
+  } finally {
+    setIsLoading(false);
+  }
   };
 
   const handleKeyDown = (event) => {
