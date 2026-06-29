@@ -4,6 +4,8 @@ import PlanTripView from "./PlanTripView";
 import FlightOptionsView from "./FlightOptionsView";
 import ProfileView from "./ProfileView";
 import "./AppShell.scss";
+import treksLogo from "../../../assets/treks-logo-horizontal.svg";
+import profileAvatar from "../../../assets/profile-avatar.png";
 
 const AppShell = () => {
   const [activeView, setActiveView] = useState("plan");
@@ -27,7 +29,9 @@ const AppShell = () => {
     <main className={`app-shell app-shell--${theme}`}>
       <header className="app-shell__header">
         <div className="app-shell__brand">
-          <div className="app-shell__logo">TREKS</div>
+          <div className="app-shell__logo">
+          <img src={treksLogo} alt="TREKS logo" />
+          </div>
 
           <div>
             <p className="app-shell__greeting">Hi Yousef 👋</p>
@@ -71,11 +75,12 @@ const AppShell = () => {
           </button>
 
           <button
-            className="app-shell__profile-button"
-            onClick={() => setActiveView("profile")}
-            type="button"
+          className="app-shell__profile-button"
+          onClick={() => setActiveView("profile")}
+          type="button"
+          aria-label="Open profile"
           >
-            YT
+          <img src={profileAvatar} alt="Profile" />
           </button>
         </div>
       </header>
