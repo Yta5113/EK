@@ -5,7 +5,7 @@ import {
   PLAN_TRIP_TEXT,
   TRIP_TYPES,
 } from "../../../../data/resourceMap";
-import { searchEmiratesAirports } from "../../../../data/neo4jAirportSearch";
+import { searchEmiratesAirports } from "../../../../data/airportService";
 
 const PlanTripView = ({ onSearchFlights }) => {
   const [formData, setFormData] = useState({
