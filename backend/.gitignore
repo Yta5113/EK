@@ -1,9 +1,12 @@
 node_modules/
 dist/
 .env
-.env.*
-venv/
-.venv/
+.DS_Store
+
+backend/venv/
+backend/__pycache__/
 __pycache__/
 *.pyc
-.DS_Store
+
+graphify-out/
+**/graphify-out/

@@ -15,14 +15,14 @@
 
   &--dark {
     --color-bg: #050505;
-    --color-surface: #2b2a2a;
+    --color-surface: #333131;
     --color-surface-soft: #18181b;
     --color-text: #ffffff;
     --color-muted: #a5a5a5;
     --color-border: rgba(255, 255, 255, 0.1);
 
     background:
-      radial-gradient(circle at top left, rgba(215, 25, 32, 0.18), transparent 30%),
+      radial-gradient(circle at top left, rgba(215, 25, 32, 0.18), transparent 90%),
       #050505;
   }
 
@@ -47,7 +47,7 @@
     position: sticky;
     top: 0;
     z-index: 40;
-    background: rgba(17, 17, 19, 0.92);
+    background: 0%;
     backdrop-filter: blur(14px);
   }
 
@@ -76,6 +76,7 @@
     color: var(--color-text);
     font-size: 18px;
     font-weight: 900;
+    position: center;
   }
 
   &__subtext {
