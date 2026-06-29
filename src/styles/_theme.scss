@@ -1,0 +1,29 @@
+.app-shell {
+  --color-bg: var(--color-bg-light);
+  --color-surface: var(--color-surface-light);
+  --color-surface-soft: var(--color-surface-soft-light);
+  --color-text: var(--color-text-light);
+  --color-muted: var(--color-muted-light);
+  --color-border: var(--color-border-light);
+  --color-red: var(--color-emirates-red);
+
+  background: var(--color-bg);
+  color: var(--color-text);
+
+  &--dark {
+    --color-bg: var(--color-bg-dark);
+    --color-surface: var(--color-surface-dark);
+    --color-surface-soft: var(--color-surface-soft-dark);
+    --color-text: var(--color-text-dark);
+    --color-muted: var(--color-muted-dark);
+    --color-border: var(--color-border-dark);
+
+    background:
+      radial-gradient(
+        circle at top left,
+        rgba(215, 25, 32, 0.18),
+        transparent 30%
+      ),
+      var(--color-bg-dark);
+  }
+}
