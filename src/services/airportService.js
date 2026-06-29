@@ -1,3 +1,5 @@
+// src/services/airportService.js
+
 import neo4j from "neo4j-driver";
 
 const driver = neo4j.driver(
@@ -13,14 +15,6 @@ export const searchEmiratesAirports = async ({
   searchText,
   originIata,
 }) => {
-  console.log("Airport search started:", {
-    fieldName,
-    searchText,
-    originIata,
-    uri: import.meta.env.VITE_NEO4J_URI,
-    database: import.meta.env.VITE_NEO4J_DATABASE,
-  });
-
   if (!searchText || searchText.trim().length < 1) {
     return [];
   }
@@ -77,16 +71,12 @@ export const searchEmiratesAirports = async ({
       originIata: cleanOriginIata,
     });
 
-    const airports = result.records.map((record) => ({
+    return result.records.map((record) => ({
       iata: record.get("iata"),
       name: record.get("name"),
       city: record.get("city"),
       country: record.get("country"),
     }));
-
-    console.log("Airport search results:", airports);
-
-    return airports;
   } catch (error) {
     console.error("Neo4j Emirates airport search failed:", error);
     return [];

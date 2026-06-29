@@ -6,17 +6,17 @@ import {
 } from "../../../data/resourceMap";
 import "./TrekBot.scss";
 import { sendTrekBotMessage } from "../../../services/trekBotService";
+import { createMessage } from "../../../utils/createMessage";
 
 const TrekBot = () => {
   const [isOpen, setIsOpen] = useState(false);
 
   const [messages, setMessages] = useState([
-    {
-      id: crypto.randomUUID(),
-      sender: "assistant",
-      text: TREKBOT_TEXT.initialMessage,
-    },
-  ]);
+  createMessage({
+    sender: "assistant",
+    text: TREKBOT_TEXT.initialMessage,
+  }),
+]);
 
   const [inputValue, setInputValue] = useState("");
   const [isLoading, setIsLoading] = useState(false);
@@ -40,11 +40,10 @@ const TrekBot = () => {
     return;
   }
 
-  const userMessage = {
-    id: crypto.randomUUID(),
-    sender: "user",
-    text: messageToSend,
-  };
+  const userMessage = createMessage({
+  sender: "user",
+  text: messageToSend,
+});
 
   setMessages((previousMessages) => [...previousMessages, userMessage]);
   setInputValue("");
@@ -56,22 +55,20 @@ const TrekBot = () => {
       history: [...messages, userMessage],
     });
 
-    const assistantMessage = {
-      id: crypto.randomUUID(),
+    const assistantMessage = createMessage({
       sender: "assistant",
       text: data.reply || ERROR_MESSAGES.notFound,
-    };
+    });
 
     setMessages((previousMessages) => [
       ...previousMessages,
       assistantMessage,
     ]);
   } catch {
-    const errorMessage = {
-      id: crypto.randomUUID(),
+    const errorMessage = createMessage({
       sender: "assistant",
       text: ERROR_MESSAGES.backendConnection,
-    };
+    });
 
     setMessages((previousMessages) => [...previousMessages, errorMessage]);
   } finally {

@@ -5,7 +5,8 @@ import {
   PLAN_TRIP_TEXT,
   TRIP_TYPES,
 } from "../../../../data/resourceMap";
-import { searchEmiratesAirports } from "../../../../data/airportService";
+import { searchEmiratesAirports } from "../../../../services/airportService";
+import { formatAirportLabel } from "../../../../utils/formatAirportLabel";
 
 const PlanTripView = ({ onSearchFlights }) => {
   const [formData, setFormData] = useState({
