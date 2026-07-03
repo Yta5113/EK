@@ -1,63 +1,202 @@
 .profile-view {
-  &__header {
-    margin-bottom: 24px;
+  color: var(--color-text);
 
-    h1 {
-      margin: 0;
-      font-size: 40px;
-    }
+  &__intro {
+    margin-bottom: 24px;
   }
 
   &__eyebrow {
-    margin: 0 0 8px;
-    color: #d71920;
-    font-weight: 800;
-    letter-spacing: 2px;
+    margin: 0 0 10px;
+    color: var(--color-red);
+    font-size: 13px;
+    font-weight: 900;
+    letter-spacing: 3px;
   }
 
-  &__grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 18px;
+  &__title {
+    margin: 0;
+    color: var(--color-text);
+    font-size: 48px;
+    line-height: 1.05;
+    letter-spacing: -1.5px;
   }
 
   &__card {
-    background: #ffffff;
-    border-radius: 20px;
-    border: 1px solid #e3e3e3;
-    padding: 24px;
-    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.06);
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 28px;
+    color: var(--color-text);
+    box-shadow: var(--shadow-soft);
+  }
 
-    h3 {
-      margin: 0 0 10px;
-    }
-
-    p {
-      color: #666;
-      margin: 0 0 10px;
-    }
-
-    strong {
-      color: #202020;
-    }
-
-    &--main {
-      grid-column: span 2;
-      display: flex;
-      align-items: center;
-      gap: 20px;
-    }
+  &__card--main {
+    padding: 22px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 18px;
   }
 
   &__avatar {
     width: 72px;
     height: 72px;
     border-radius: 50%;
-    background: #d71920;
-    color: #ffffff;
+    overflow: hidden;
+    flex-shrink: 0;
+    background: var(--color-surface-soft);
+    border: 2px solid var(--color-border);
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+    }
+  }
+
+  &__user-info {
+    min-width: 0;
+
+    h2 {
+      margin: 0;
+      color: var(--color-text);
+      font-size: 22px;
+      font-weight: 900;
+      line-height: 1.1;
+    }
+
+    p {
+      margin: 6px 0 0;
+      color: var(--color-muted);
+      font-size: 14px;
+      line-height: 1.4;
+    }
+
+    span {
+      display: inline-flex;
+      margin-top: 10px;
+      padding: 7px 10px;
+      border-radius: 999px;
+      background: var(--color-surface-soft);
+      border: 1px solid var(--color-border);
+      color: var(--color-muted);
+      font-size: 12px;
+      font-weight: 800;
+    }
+  }
+
+  &__grid {
     display: grid;
-    place-items: center;
-    font-size: 24px;
-    font-weight: 800;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  &__stat-card {
+    min-height: 150px;
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    p {
+      margin: 0;
+      color: var(--color-muted);
+      font-size: 14px;
+      line-height: 1.35;
+    }
+
+    h3 {
+      margin: 20px 0 4px;
+      color: var(--color-text);
+      font-size: 24px;
+      line-height: 1.1;
+    }
+
+    span {
+      color: var(--color-muted);
+      font-size: 13px;
+      font-weight: 800;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .profile-view {
+    &__intro {
+      margin-bottom: 18px;
+    }
+
+    &__eyebrow {
+      font-size: 12px;
+      letter-spacing: 2px;
+    }
+
+    &__title {
+      font-size: 38px;
+      line-height: 1.08;
+    }
+
+    &__card {
+      border-radius: 24px;
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      box-shadow: none;
+    }
+
+    &__card--main {
+      padding: 18px;
+      gap: 14px;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+
+    &__avatar {
+      width: 58px;
+      height: 58px;
+
+      img {
+        object-fit: cover;
+        object-position: center top;
+      }
+    }
+
+    &__user-info {
+      h2 {
+        font-size: 18px;
+      }
+
+      p {
+        font-size: 13px;
+      }
+
+      span {
+        font-size: 11px;
+        padding: 6px 9px;
+      }
+    }
+
+    &__grid {
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    &__stat-card {
+      min-height: 132px;
+      padding: 16px;
+
+      p {
+        font-size: 12px;
+      }
+
+      h3 {
+        font-size: 18px;
+        margin: 14px 0 4px;
+      }
+
+      span {
+        font-size: 11px;
+      }
+    }
   }
 }

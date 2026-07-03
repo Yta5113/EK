@@ -1,42 +1,103 @@
 .app-shell {
-  --color-bg: #f5f5f5;
-  --color-surface: #ffffff;
-  --color-surface-soft: #f7f7f7;
-  --color-text: #202020;
-  --color-muted: #666666;
-  --color-border: #e4e4e4;
-  --color-red: #d71920;
+  --color-bg: var(--color-bg-light);
+  --color-surface: var(--color-surface-light);
+  --color-surface-soft: var(--color-surface-soft-light);
+  --color-text: var(--color-text-light);
+  --color-muted: var(--color-muted-light);
+  --color-border: var(--color-border-light);
+  --color-red: var(--color-emirates-red);
 
   min-height: 100vh;
   background: var(--color-bg);
   color: var(--color-text);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "EmiratesCustom", Arial, Helvetica, sans-serif;
   transition: background 0.2s ease, color 0.2s ease;
 
+  &--light &__notification-button {
+  background: #333333;
+  color: #d8d8d8;
+  border-color: #d8d8d8;
+}
+
+&--light &__notification-dot {
+  border-color: #ffffff;
+}
+
+&--light &__notification-panel {
+  background: #ffffff;
+  border-color: #d8d8d8;
+}
+
+&--light &__notification-header {
+  border-bottom: 1px solid #e4e4e4;
+
+  p {
+    color: #202020;
+  }
+
+  span {
+    color: #666666;
+  }
+}
+
+&--light &__notification-close {
+  color: #202020;
+}
+
+&--light &__notification-item {
+  border-bottom: 1px solid #eeeeee;
+
+  h3 {
+    color: #202020;
+  }
+
+  p {
+    color: #666666;
+  }
+
+  span {
+    color: #888888;
+  }
+}
+
   &--dark {
-    --color-bg: #050505;
-    --color-surface: #111113;
-    --color-surface-soft: #18181b;
-    --color-text: #ffffff;
-    --color-muted: #a5a5a5;
-    --color-border: rgba(255, 255, 255, 0.1);
+    --color-bg: var(--color-bg-dark);
+    --color-surface: var(--color-surface-dark);
+    --color-surface-soft: var(--color-surface-soft-dark);
+    --color-text: var(--color-text-dark);
+    --color-muted: var(--color-muted-dark);
+    --color-border: var(--color-border-dark);
 
     background:
       radial-gradient(
         circle at top left,
-        rgba(215, 25, 32, 0.18),
-        transparent 70%
+        rgba(120, 0, 0, 0.55),
+        transparent 58%
       ),
-      #050505;
+      radial-gradient(
+        circle at bottom right,
+        rgba(80, 0, 0, 0.32),
+        transparent 52%
+      ),
+      var(--color-bg-dark);
   }
 
   &--light {
-    --color-bg: #f4f4f4;
-    --color-surface: #ffffff;
-    --color-surface-soft: #f7f7f7;
-    --color-text: #202020;
-    --color-muted: #666666;
-    --color-border: #e4e4e4;
+    --color-bg: var(--color-bg-light);
+    --color-surface: var(--color-surface-light);
+    --color-surface-soft: var(--color-surface-soft-light);
+    --color-text: var(--color-text-light);
+    --color-muted: var(--color-muted-light);
+    --color-border: var(--color-border-light);
+  }
+
+  &--light &__logo img {
+    filter: brightness(0) saturate(100%) invert(16%) sepia(96%)
+      saturate(4400%) hue-rotate(350deg) brightness(92%) contrast(98%);
+  }
+
+  &--dark &__logo img {
+    filter: none;
   }
 
   &__header {
@@ -51,13 +112,20 @@
     position: sticky;
     top: 0;
     z-index: 40;
-    background: rgba(5, 5, 5, 0.72);
+    background: var(--color-emirates-grey);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  &--dark &__header {
+    background: rgba(51, 51, 51, 0.82);
     backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
   }
 
   &--light &__header {
-    background: rgba(255, 255, 255, 0.92);
-    border-bottom: 1px solid var(--color-border);
+    background: #333333;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
   }
 
   &__brand {
@@ -89,7 +157,7 @@
 
   &__greeting {
     margin: 0;
-    color: var(--color-text);
+    color: #ffffff;
     font-size: 18px;
     font-weight: 900;
     line-height: 1.15;
@@ -97,8 +165,8 @@
 
   &__subtext {
     margin: 4px 0 0;
-    color: var(--color-muted);
-    font-size: 5px;
+    color: #d0d0d0;
+    font-size: 12px;
     line-height: 1.25;
   }
 
@@ -109,10 +177,10 @@
 
   &__nav-button,
   &__theme-button {
-    border: 1px solid var(--color-border);
-    background: var(--color-surface-soft);
-    color: var(--color-text);
-    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    background: var(--color-emirates-grey-soft);
+    color: #ffffff;
+    border-radius: var(--radius-md);
     padding: 10px 16px;
     font-size: 14px;
     font-weight: 900;
@@ -137,38 +205,158 @@
   }
 
   &__profile-button {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    background: var(--color-emirates-grey-soft);
+    padding: 0;
+    cursor: pointer;
+    flex-shrink: 0;
+    overflow: hidden;
 
-  width: 42px;
-
-  height: 42px;
-
-  border-radius: 50%;
-
-  border: 1px solid var(--color-border);
-
-  background: var(--color-surface-soft);
-
-  padding: 0;
-
-  cursor: pointer;
-
-  flex-shrink: 0;
-
-  overflow: hidden;
-
-  img {
-
-    width: 100%;
-
-    height: 100%;
-
-    object-fit: cover;
-
-    display: block;
-
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
   }
 
-}
+  &__notification-wrap {
+    position: relative;
+  }
+
+  &__notification-button {
+    width: 42px;
+    height: 42px;
+    border-radius: var(--radius-md);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    background: var(--color-emirates-grey-soft);
+    color: #ffffff;
+    cursor: pointer;
+    display: grid;
+    place-items: center;
+    position: relative;
+    padding: 0;
+
+    &:hover {
+      border-color: var(--color-red);
+    }
+  }
+
+  &__notification-icon {
+    width: 20px;
+    height: 20px;
+    fill: currentColor;
+  }
+
+  &__notification-dot {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    width: 8px;
+    height: 8px;
+    background: var(--color-red);
+    border-radius: 50%;
+    border: 1px solid #333333;
+  }
+
+  &__notification-panel {
+    position: absolute;
+    top: 52px;
+    right: 0;
+    width: 340px;
+    background: var(--color-emirates-grey);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-strong);
+    z-index: 120;
+    overflow: hidden;
+  }
+
+  &__notification-header {
+    padding: 16px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 14px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+
+    p {
+      margin: 0;
+      color: #ffffff;
+      font-size: 15px;
+      font-weight: 900;
+    }
+
+    span {
+      display: block;
+      margin-top: 4px;
+      color: #d0d0d0;
+      font-size: 12px;
+      font-weight: 700;
+    }
+  }
+
+  &__notification-close {
+    border: none;
+    background: transparent;
+    color: #ffffff;
+    font-size: 22px;
+    line-height: 1;
+    cursor: pointer;
+    padding: 0;
+  }
+
+  &__notification-list {
+    display: grid;
+  }
+
+  &__notification-item {
+    padding: 14px 16px;
+    display: grid;
+    grid-template-columns: 58px 1fr;
+    gap: 12px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+
+    &:last-child {
+      border-bottom: none;
+    }
+
+    h3 {
+      margin: 0;
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: 900;
+      line-height: 1.3;
+    }
+
+    p {
+      margin: 6px 0;
+      color: #d0d0d0;
+      font-size: 12px;
+      line-height: 1.4;
+    }
+
+    span {
+      color: #999999;
+      font-size: 11px;
+      font-weight: 800;
+    }
+  }
+
+  &__notification-type {
+    width: fit-content;
+    height: fit-content;
+    padding: 5px 7px;
+    background: rgba(215, 25, 32, 0.14);
+    border: 1px solid rgba(215, 25, 32, 0.35);
+    border-radius: var(--radius-sm);
+    color: var(--color-red);
+    font-size: 10px;
+    font-weight: 900;
+  }
 
   &__content {
     max-width: 1180px;
@@ -191,21 +379,21 @@
       padding: 14px 16px;
       display: flex;
       align-items: center;
-      grid-template-columns: 1fr auto 1fr;
+      justify-content: space-between;
       gap: 12px;
-      overflow: hidden;
+      overflow: visible;
+      background: var(--color-emirates-grey);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
     }
 
     &__brand {
-      grid-column:2;
       display: flex;
       min-width: 0;
-      gap: 6px;
+      gap: 4px;
       flex-direction: column;
       align-items: center;
-      gap: 4px;
-
-}
+      flex: 1;
+    }
 
     &__logo {
       width: 72px;
@@ -220,40 +408,31 @@
     }
 
     &__greeting {
+      font-size: 12px;
+      max-width: none;
+      white-space: nowrap;
+      line-height: 1.1;
+      text-align: center;
+      color: #ffffff;
+    }
 
-  font-size: 12px;
-
-  max-width: none;
-
-  white-space: nowrap;
-
-  line-height: 1.1;
-
-  text-align: center;
-
-}
-
-&__subtext {
-
-  font-size: 10px;
-
-  max-width: none;
-
-  white-space: nowrap;
-
-  line-height: 1.1;
-
-  margin-top: 2px;
-  text-align: center;
-
-}
-
+    &__subtext {
+      font-size: 10px;
+      max-width: none;
+      white-space: nowrap;
+      line-height: 1.1;
+      margin-top: 2px;
+      text-align: center;
+      color: #d0d0d0;
+    }
 
     &__nav {
       display: none;
     }
 
     &__actions {
+      display: flex;
+      align-items: center;
       gap: 8px;
       flex-shrink: 0;
     }
@@ -263,9 +442,30 @@
       font-size: 12px;
     }
 
-    &__profile-button {
+    &__profile-button,
+    &__notification-button {
       width: 36px;
       height: 36px;
+    }
+
+    &__notification-icon {
+      width: 18px;
+      height: 18px;
+    }
+
+    &__notification-panel {
+      position: fixed;
+      top: 86px;
+      left: 16px;
+      right: 16px;
+      width: auto;
+      max-width: 398px;
+      margin: 0 auto;
+    }
+
+    &__notification-item {
+      grid-template-columns: 52px 1fr;
+      padding: 13px 14px;
     }
 
     &__content {
@@ -283,24 +483,19 @@
       max-width: 430px;
       height: 78px;
       padding: 10px 18px 18px;
-      background: rgba(11, 11, 13, 0.96);
+      background: var(--color-emirates-grey);
       backdrop-filter: blur(16px);
-      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 8px;
       z-index: 80;
     }
 
-    &--light &__bottom-nav {
-      background: rgba(255, 255, 255, 0.96);
-      border-top: 1px solid var(--color-border);
-    }
-
     &__bottom-button {
       border: none;
       background: transparent;
-      color: var(--color-muted);
+      color: #d0d0d0;
       font-size: 11px;
       font-weight: 800;
       cursor: pointer;

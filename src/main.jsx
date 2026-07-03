@@ -5,6 +5,7 @@ import { store } from "./store/store";
 import App from "./App";
 import "./styles/global.scss";
 
+
 createRoot(document.getElementById("root")).render(
   <StrictMode>
     <Provider store={store}>
