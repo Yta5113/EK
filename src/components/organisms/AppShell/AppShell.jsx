@@ -6,6 +6,7 @@ import ProfileView from "./ProfileView";
 import "./AppShell.scss";
 import treksLogo from "../../../assets/treks-logo-horizontal.svg";
 import profileAvatar from "../../../assets/profile-avatar.png";
+import { NOTIFICATIONS } from "../../../data/resourceMap";
 
 const AppShell = () => {
   const [activeView, setActiveView] = useState("plan");
@@ -17,30 +18,6 @@ const AppShell = () => {
   localStorage.setItem("treks-theme", theme);
   } , [theme]);
   const [isNotificationOpen, setIsNotificationOpen] = useState(false);
-
-  const notifications = [
-    {
-      id: 1,
-      type: "Flight",
-      title: "EK203 seat availability updated",
-      message: "Economy seats are now limited for DXB to JFK on 26 Jun.",
-      time: "10 min ago",
-    },
-    {
-      id: 2,
-      type: "Event",
-      title: "TREKS maintenance window",
-      message: "Some staff travel services may be unavailable tonight.",
-      time: "Today",
-    },
-    {
-      id: 3,
-      type: "Policy",
-      title: "CAT C reminder",
-      message: "Check ticket validity before confirming your booking.",
-      time: "Yesterday",
-    },
-  ];
 
   const handleSearchFlights = (details) => {
     setSearchDetails(details);
@@ -136,7 +113,7 @@ const AppShell = () => {
                 </div>
 
                 <div className="app-shell__notification-list">
-                  {notifications.map((notification) => (
+                  {NOTIFICATIONS.map((notification) => (
                     <article
                       className="app-shell__notification-item"
                       key={notification.id}
