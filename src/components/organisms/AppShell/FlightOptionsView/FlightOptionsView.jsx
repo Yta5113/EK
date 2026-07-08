@@ -1,5 +1,8 @@
 import "./FlightOptionsView.scss";
-import { MOCK_FLIGHT_OPTIONS } from "../../../../data/resourceMap";
+import {
+  MOCK_FLIGHT_OPTIONS,
+  FLIGHT_OPTIONS_TEXT,
+} from "../../../../data/resourceMap";
 import { isFlightAvailable, formatSeatSummary } from "../../../../utils/flight";
 
 const FlightOptionsView = ({ searchDetails, onChangeSearch }) => {
@@ -19,7 +22,7 @@ const FlightOptionsView = ({ searchDetails, onChangeSearch }) => {
           type="button"
           onClick={onChangeSearch}
         >
-          ← Change search
+          ← {FLIGHT_OPTIONS_TEXT.changeSearchLabel}
         </button>
 
         <span className="flight-options-view__pill">
@@ -29,8 +32,12 @@ const FlightOptionsView = ({ searchDetails, onChangeSearch }) => {
 
       <div className="flight-options-view__header">
         <div>
-          <p className="flight-options-view__eyebrow">FLIGHT OPTIONS</p>
-          <h1 className="flight-options-view__title">Select your flight</h1>
+          <p className="flight-options-view__eyebrow">
+            {FLIGHT_OPTIONS_TEXT.eyebrow}
+          </p>
+          <h1 className="flight-options-view__title">
+            {FLIGHT_OPTIONS_TEXT.title}
+          </h1>
           <p className="flight-options-view__route">
             {details.departure} to {details.destination} · {details.cabinClass}
           </p>

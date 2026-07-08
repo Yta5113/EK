@@ -1,12 +1,13 @@
 import profileAvatar from "../../../../assets/profile-avatar.png";
 import "./ProfileView.scss";
+import { PROFILE_TEXT } from "../../../../data/resourceMap";
 
 const ProfileView = () => {
   return (
     <section className="profile-view">
       <div className="profile-view__intro">
-        <p className="profile-view__eyebrow">MY TREKS</p>
-        <h1 className="profile-view__title">Profile & Settings</h1>
+        <p className="profile-view__eyebrow">{PROFILE_TEXT.eyebrow}</p>
+        <h1 className="profile-view__title">{PROFILE_TEXT.title}</h1>
       </div>
 
       <section className="profile-view__card profile-view__card--main">

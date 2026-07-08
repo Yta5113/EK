@@ -21,16 +21,16 @@ export const PLAN_TRIP_TEXT = {
 };
 
 export const FLIGHT_OPTIONS_TEXT = {
-  eyebrow: "AVAILABLE OPTIONS",
-  title: "Flight options",
+  eyebrow: "FLIGHT OPTIONS",
+  title: "Select your flight",
   emptyTitle: "No search selected",
   emptyDescription: "Plan a trip first to compare available flight options.",
-  changeSearchLabel: "Change Search",
+  changeSearchLabel: "Change search",
 };
 
 export const PROFILE_TEXT = {
-  eyebrow: "STAFF PROFILE",
-  title: "Your travel profile",
+  eyebrow: "MY TREKS",
+  title: "Profile & Settings",
   description:
     "View your staff travel category, ticket balance, and eligible benefits.",
 };
