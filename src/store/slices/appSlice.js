@@ -1,8 +1,10 @@
 import { createSlice } from "@reduxjs/toolkit";
 
+const getInitialTheme = () => localStorage.getItem("treks-theme") || "dark";
+
 const initialState = {
   activeView: "plan",
-  theme: "dark",
+  theme: getInitialTheme(),
 };
 
 const appSlice = createSlice({
@@ -12,11 +14,18 @@ const appSlice = createSlice({
     setActiveView: (state, action) => {
       state.activeView = action.payload;
     },
+    setTheme: (state, action) => {
+      state.theme = action.payload;
+    },
     toggleTheme: (state) => {
       state.theme = state.theme === "dark" ? "light" : "dark";
     },
   },
 });
 
-export const { setActiveView, toggleTheme } = appSlice.actions;
+export const { setActiveView, setTheme, toggleTheme } = appSlice.actions;
+
+export const selectActiveView = (state) => state.app.activeView;
+export const selectTheme = (state) => state.app.theme;
+
 export default appSlice.reducer;

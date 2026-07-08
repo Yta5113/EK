@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { useDispatch, useSelector } from "react-redux";
 import TrekBot from "../../molecules/TrekBot";
 import PlanTripView from "./PlanTripView";
 import FlightOptionsView from "./FlightOptionsView";
@@ -7,29 +8,36 @@ import "./AppShell.scss";
 import treksLogo from "../../../assets/treks-logo-horizontal.svg";
 import profileAvatar from "../../../assets/profile-avatar.png";
 import { NOTIFICATIONS } from "../../../data/resourceMap";
+import {
+  selectActiveView,
+  selectTheme,
+  setActiveView,
+  toggleTheme,
+} from "../../../store/slices/appSlice";
 
 const AppShell = () => {
-  const [activeView, setActiveView] = useState("plan");
+  const dispatch = useDispatch();
+  const activeView = useSelector(selectActiveView);
+  const theme = useSelector(selectTheme);
+
   const [searchDetails, setSearchDetails] = useState(null);
-  const [theme, setTheme] = useState(() => {
-  return localStorage.getItem("treks-theme") || "dark";
-  });
+  const [isNotificationOpen, setIsNotificationOpen] = useState(false);
+
   useEffect(() => {
   localStorage.setItem("treks-theme", theme);
   } , [theme]);
-  const [isNotificationOpen, setIsNotificationOpen] = useState(false);
 
   const handleSearchFlights = (details) => {
     setSearchDetails(details);
-    setActiveView("options");
+    dispatch(setActiveView("options"));
   };
 
   const handleChangeSearch = () => {
-    setActiveView("plan");
+    dispatch(setActiveView("plan"));
   };
 
   const handleToggleTheme = () => {
-    setTheme((currentTheme) => (currentTheme === "dark" ? "light" : "dark"));
+    dispatch(toggleTheme());
   };
 
   return (
@@ -53,7 +61,7 @@ const AppShell = () => {
                 ? "app-shell__nav-button app-shell__nav-button--active"
                 : "app-shell__nav-button"
             }
-            onClick={() => setActiveView("plan")}
+            onClick={() => dispatch(setActiveView("plan"))}
             type="button"
           >
             Plan Trip
@@ -65,7 +73,7 @@ const AppShell = () => {
                 ? "app-shell__nav-button app-shell__nav-button--active"
                 : "app-shell__nav-button"
             }
-            onClick={() => setActiveView("profile")}
+            onClick={() => dispatch(setActiveView("profile"))}
             type="button"
           >
             Profile
@@ -144,7 +152,7 @@ const AppShell = () => {
 
           <button
             className="app-shell__profile-button"
-            onClick={() => setActiveView("profile")}
+            onClick={() => dispatch(setActiveView("profile"))}
             type="button"
             aria-label="Open profile"
           >
@@ -175,7 +183,7 @@ const AppShell = () => {
               ? "app-shell__bottom-button app-shell__bottom-button--active"
               : "app-shell__bottom-button"
           }
-          onClick={() => setActiveView("plan")}
+          onClick={() => dispatch(setActiveView("plan"))}
           type="button"
         >
           <span>⌂</span>
@@ -188,7 +196,7 @@ const AppShell = () => {
               ? "app-shell__bottom-button app-shell__bottom-button--active"
               : "app-shell__bottom-button"
           }
-          onClick={() => setActiveView("options")}
+          onClick={() => dispatch(setActiveView("options"))}
           type="button"
           disabled={!searchDetails}
         >
@@ -202,7 +210,7 @@ const AppShell = () => {
               ? "app-shell__bottom-button app-shell__bottom-button--active"
               : "app-shell__bottom-button"
           }
-          onClick={() => setActiveView("profile")}
+          onClick={() => dispatch(setActiveView("profile"))}
           type="button"
         >
           <span>◉</span>
