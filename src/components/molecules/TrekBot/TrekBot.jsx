@@ -6,7 +6,7 @@ import {
 } from "../../../data/resourceMap";
 import "./TrekBot.scss";
 import { sendTrekBotMessage } from "../../../services/trekBotService";
-import { createMessage } from "../../../utils/createMessage";
+import { createMessage } from "../../../utils/trekbot";
 
 const TrekBot = () => {
   const [isOpen, setIsOpen] = useState(false);

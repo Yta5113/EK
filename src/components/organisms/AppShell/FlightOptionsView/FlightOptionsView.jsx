@@ -1,5 +1,6 @@
 import "./FlightOptionsView.scss";
 import { MOCK_FLIGHT_OPTIONS } from "../../../../data/resourceMap";
+import { isFlightAvailable, formatSeatSummary } from "../../../../utils/flight";
 
 const FlightOptionsView = ({ searchDetails, onChangeSearch }) => {
   const details = searchDetails || {
@@ -42,7 +43,7 @@ const FlightOptionsView = ({ searchDetails, onChangeSearch }) => {
 
       <div className="flight-options-view__list">
         {MOCK_FLIGHT_OPTIONS.map((flight) => {
-          const hasSeats = flight.availableSeats > 0;
+          const hasSeats = isFlightAvailable(flight);
 
           return (
             <article
@@ -104,9 +105,7 @@ const FlightOptionsView = ({ searchDetails, onChangeSearch }) => {
               <div className="flight-options-view__footer">
                 <div>
                   <p className="flight-options-view__seat-summary">
-                    {hasSeats
-                      ? `${flight.availableSeats} seats available`
-                      : "No seats available"}
+                    {formatSeatSummary(flight)}
                   </p>
                   <span>{details.ticketCategory} · {details.cabinClass}</span>
                 </div>

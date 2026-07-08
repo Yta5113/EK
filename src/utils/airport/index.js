@@ -1,5 +1,3 @@
-// src/utils/formatAirportLabel.js
-
 export const formatAirportLabel = (airport) => {
   if (!airport) {
     return "";
