@@ -14,13 +14,17 @@ import {
   setActiveView,
   toggleTheme,
 } from "../../../store/slices/appSlice";
+import {
+  selectSearchDetails,
+  setSearchDetails,
+} from "../../../store/slices/tripSlice";
 
 const AppShell = () => {
   const dispatch = useDispatch();
   const activeView = useSelector(selectActiveView);
   const theme = useSelector(selectTheme);
+  const searchDetails = useSelector(selectSearchDetails);
 
-  const [searchDetails, setSearchDetails] = useState(null);
   const [isNotificationOpen, setIsNotificationOpen] = useState(false);
 
   useEffect(() => {
@@ -28,7 +32,7 @@ const AppShell = () => {
   } , [theme]);
 
   const handleSearchFlights = (details) => {
-    setSearchDetails(details);
+    dispatch(setSearchDetails(details));
     dispatch(setActiveView("options"));
   };
 

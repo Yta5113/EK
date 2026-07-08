@@ -25,4 +25,7 @@ const tripSlice = createSlice({
 export const { setSearchDetails, setSelectedFlight, clearTripSearch } =
   tripSlice.actions;
 
+export const selectSearchDetails = (state) => state.trip.searchDetails;
+export const selectSelectedFlight = (state) => state.trip.selectedFlight;
+
 export default tripSlice.reducer;
