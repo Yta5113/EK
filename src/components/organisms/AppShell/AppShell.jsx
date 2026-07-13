@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
 import { useDispatch, useSelector } from "react-redux";
 import TrekBot from "../../molecules/TrekBot";
 import PlanTripView from "./PlanTripView";
@@ -7,7 +7,6 @@ import ProfileView from "./ProfileView";
 import "./AppShell.scss";
 import treksLogo from "../../../assets/treks-logo-horizontal.svg";
 import profileAvatar from "../../../assets/profile-avatar.png";
-import { NOTIFICATIONS } from "../../../data/resourceMap";
 import {
   selectActiveView,
   selectTheme,
@@ -18,6 +17,13 @@ import {
   selectSearchDetails,
   setSearchDetails,
 } from "../../../store/slices/tripSlice";
+import {
+  selectIsNotificationOpen,
+  selectNotifications,
+  selectUnreadCount,
+  toggleNotifications,
+  closeNotifications,
+} from "../../../store/slices/notificationSlice";
 
 const AppShell = () => {
   const dispatch = useDispatch();
@@ -25,7 +31,9 @@ const AppShell = () => {
   const theme = useSelector(selectTheme);
   const searchDetails = useSelector(selectSearchDetails);
 
-  const [isNotificationOpen, setIsNotificationOpen] = useState(false);
+  const isNotificationOpen = useSelector(selectIsNotificationOpen);
+  const notifications = useSelector(selectNotifications);
+  const unreadCount = useSelector(selectUnreadCount);
 
   useEffect(() => {
   localStorage.setItem("treks-theme", theme);
@@ -90,9 +98,7 @@ const AppShell = () => {
               className="app-shell__notification-button"
               type="button"
               aria-label="Open notifications"
-              onClick={() =>
-                setIsNotificationOpen((previousValue) => !previousValue)
-              }
+              onClick={() => dispatch(toggleNotifications())}
             >
               <svg
                 className="app-shell__notification-icon"
@@ -103,7 +109,9 @@ const AppShell = () => {
                 <path d="M18.4 16.5l-1.2-1.8V10a5.2 5.2 0 0 0-3.9-5.05V4a1.3 1.3 0 0 0-2.6 0v.95A5.2 5.2 0 0 0 6.8 10v4.7l-1.2 1.8A1 1 0 0 0 6.45 18h11.1a1 1 0 0 0 .85-1.5Z" />
               </svg>
 
-              <span className="app-shell__notification-dot" />
+              {unreadCount > 0 && (
+                <span className="app-shell__notification-dot" />
+              )}
             </button>
 
             {isNotificationOpen && (
@@ -118,14 +126,14 @@ const AppShell = () => {
                     className="app-shell__notification-close"
                     type="button"
                     aria-label="Close notifications"
-                    onClick={() => setIsNotificationOpen(false)}
+                    onClick={() => dispatch(closeNotifications())}
                   >
                     ×
                   </button>
                 </div>
 
                 <div className="app-shell__notification-list">
-                  {NOTIFICATIONS.map((notification) => (
+                  {notifications.map((notification) => (
                     <article
                       className="app-shell__notification-item"
                       key={notification.id}
