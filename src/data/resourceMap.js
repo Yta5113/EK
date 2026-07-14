@@ -1,5 +1,5 @@
-export { ERROR_MESSAGES } from "../constants/errors";
-export { SUGGESTED_QUESTIONS } from "../constants/suggestedQuestions";
+export { ERROR_MESSAGES } from "@constants/errors";
+export { SUGGESTED_QUESTIONS } from "@constants/suggestedQuestions";
 
 export {
   TREKBOT_TEXT,
@@ -8,7 +8,7 @@ export {
   CHECKOUT_TEXT,
   MANAGE_BOOKING_TEXT,
   PROFILE_TEXT,
-} from "../constants/appText";
+} from "@constants/appText";
 
 export {
   TRIP_TYPES,
@@ -16,8 +16,8 @@ export {
   TICKET_CATEGORIES,
   CABIN_CLASSES,
   PLAN_TRIP_FIELDS,
-} from "../constants/ticketOptions";
+} from "@constants/ticketOptions";
 
-export { NOTIFICATIONS } from "../constants/notifications";
+export { NOTIFICATIONS } from "@mocks/notifications";
 
-export { MOCK_FLIGHT_OPTIONS } from "../constants/mockFlights";
+export { MOCK_FLIGHT_OPTIONS } from "@mocks/mockFlights";
