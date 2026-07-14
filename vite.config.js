@@ -18,7 +18,7 @@ export default defineConfig({
       '@constants': resolvePath('./src/constants'),
       '@services': resolvePath('./src/services'),
       '@store': resolvePath('./src/store'),
-      '@utils': resolvePath('./src/utils'),
+      '@utils': resolvePath('./src/rendering-template/templates/utils'),
       '@styles': resolvePath('./src/styles'),
       '@assets': resolvePath('./src/rendering-template/templates/uiassets'),
     },
