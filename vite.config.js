@@ -11,7 +11,7 @@ export default defineConfig({
     alias: {
       '@src': resolvePath('./src'),
       '@components': resolvePath('./src/components'),
-      '@atoms': resolvePath('./src/components/ui'),
+      '@atoms': resolvePath('./src/components/atoms'),
       '@molecules': resolvePath('./src/components/molecules'),
       '@organisms': resolvePath('./src/components/organisms'),
       '@config': resolvePath('./src/data'),
@@ -20,7 +20,7 @@ export default defineConfig({
       '@store': resolvePath('./src/store'),
       '@utils': resolvePath('./src/utils'),
       '@styles': resolvePath('./src/styles'),
-      '@assets': resolvePath('./src/assets'),
+      '@assets': resolvePath('./src/rendering-template/templates/uiassets'),
     },
   },
 })

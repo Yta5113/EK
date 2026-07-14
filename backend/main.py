@@ -164,7 +164,12 @@ class CancelBookingResponse(BaseModel):
     booking: Optional[BookingResponse] = None
 
 
-CURRENT_BOOKING: dict[str, Any] | None = None
+class CancelBookingByIdResponse(BaseModel):
+    success: bool
+    bookingId: str
+
+
+BOOKINGS: list[dict[str, Any]] = []
 _booking_counter = 0
 
 
@@ -184,32 +189,52 @@ def get_flights(
 
 @app.post("/bookings", response_model=BookingResponse)
 def create_booking(request: BookingRequest) -> dict[str, Any]:
-    global CURRENT_BOOKING, _booking_counter
+    global _booking_counter
 
     _booking_counter += 1
-    CURRENT_BOOKING = {
+    booking = {
         "id": f"BK-{_booking_counter:04d}",
         "searchDetails": request.searchDetails,
         "selectedFlight": request.selectedFlight,
         "checkoutDetails": request.checkoutDetails,
         "confirmedAt": datetime.now(timezone.utc).isoformat(),
     }
+    BOOKINGS.append(booking)
 
-    return CURRENT_BOOKING
+    return booking
 
 
+@app.get("/bookings", response_model=list[BookingResponse])
+def get_bookings() -> list[dict[str, Any]]:
+    return BOOKINGS
+
+
+# Legacy single-booking endpoint, kept for backward compatibility.
+# New frontend code uses GET /bookings instead.
 @app.get("/bookings/current", response_model=Optional[BookingResponse])
 def get_current_booking() -> dict[str, Any] | None:
-    return CURRENT_BOOKING
+    return BOOKINGS[-1] if BOOKINGS else None
 
 
+# Legacy single-booking endpoint, kept for backward compatibility.
+# New frontend code uses DELETE /bookings/{booking_id} instead.
+# Must be declared before the /bookings/{booking_id} route below, or
+# FastAPI would match "current" as a booking_id path parameter.
 @app.delete("/bookings/current", response_model=CancelBookingResponse)
 def cancel_current_booking() -> dict[str, Any]:
-    global CURRENT_BOOKING
-
-    CURRENT_BOOKING = None
+    if BOOKINGS:
+        BOOKINGS.pop()
 
     return {"success": True, "booking": None}
+
+
+@app.delete("/bookings/{booking_id}", response_model=CancelBookingByIdResponse)
+def cancel_booking(booking_id: str) -> dict[str, Any]:
+    global BOOKINGS
+
+    BOOKINGS = [booking for booking in BOOKINGS if booking["id"] != booking_id]
+
+    return {"success": True, "bookingId": booking_id}
 
 
 def normalize_text(text: str) -> str:
