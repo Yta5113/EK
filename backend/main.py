@@ -1,11 +1,12 @@
 import re
-from typing import Any
+from datetime import datetime, timezone
+from typing import Any, Optional
 
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
-from backend.mock_data import mock_flights, staff_travel_chunks
+from backend.mock_data import mock_flight_options, mock_flights, staff_travel_chunks
 
 ALLOWED_ORIGINS = ["http://localhost:5173"]
 DEFAULT_REPLY = "I could not find this information in the available TREKS data."
@@ -113,7 +114,7 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=ALLOWED_ORIGINS,
     allow_credentials=False,
-    allow_methods=["GET", "POST"],
+    allow_methods=["GET", "POST", "DELETE"],
     allow_headers=["Content-Type"],
 )
 
@@ -133,9 +134,82 @@ class ChatResponse(BaseModel):
     reply: str
 
 
+class FlightOption(BaseModel):
+    flightNumber: str
+    departTime: str
+    arriveTime: str
+    duration: str
+    aircraft: str
+    availableSeats: int
+    capacity: dict[str, int]
+    seats: dict[str, Any]
+
+
+class BookingRequest(BaseModel):
+    searchDetails: dict[str, Any]
+    selectedFlight: dict[str, Any]
+    checkoutDetails: dict[str, Any]
+
+
+class BookingResponse(BaseModel):
+    id: str
+    searchDetails: dict[str, Any]
+    selectedFlight: dict[str, Any]
+    checkoutDetails: dict[str, Any]
+    confirmedAt: str
+
+
+class CancelBookingResponse(BaseModel):
+    success: bool
+    booking: Optional[BookingResponse] = None
+
+
+CURRENT_BOOKING: dict[str, Any] | None = None
+_booking_counter = 0
+
+
 @app.get("/")
 def home() -> dict[str, str]:
     return {"message": "TrekBot backend is running"}
+
+
+@app.get("/flights", response_model=list[FlightOption])
+def get_flights(
+    departure: str | None = None,
+    destination: str | None = None,
+    date: str | None = None,
+) -> list[dict[str, Any]]:
+    return mock_flight_options
+
+
+@app.post("/bookings", response_model=BookingResponse)
+def create_booking(request: BookingRequest) -> dict[str, Any]:
+    global CURRENT_BOOKING, _booking_counter
+
+    _booking_counter += 1
+    CURRENT_BOOKING = {
+        "id": f"BK-{_booking_counter:04d}",
+        "searchDetails": request.searchDetails,
+        "selectedFlight": request.selectedFlight,
+        "checkoutDetails": request.checkoutDetails,
+        "confirmedAt": datetime.now(timezone.utc).isoformat(),
+    }
+
+    return CURRENT_BOOKING
+
+
+@app.get("/bookings/current", response_model=Optional[BookingResponse])
+def get_current_booking() -> dict[str, Any] | None:
+    return CURRENT_BOOKING
+
+
+@app.delete("/bookings/current", response_model=CancelBookingResponse)
+def cancel_current_booking() -> dict[str, Any]:
+    global CURRENT_BOOKING
+
+    CURRENT_BOOKING = None
+
+    return {"success": True, "booking": None}
 
 
 def normalize_text(text: str) -> str:

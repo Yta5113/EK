@@ -34,6 +34,39 @@ mock_flights = [
     },
 ]
 
+mock_flight_options = [
+    {
+        "flightNumber": "EK203",
+        "departTime": "02:50",
+        "arriveTime": "08:50",
+        "duration": "14 hours 00 minutes",
+        "aircraft": "Airbus A380",
+        "availableSeats": 4,
+        "capacity": {"F": 14, "J": 76, "Y": 427},
+        "seats": {"F": "-", "J": 3, "Y": 4},
+    },
+    {
+        "flightNumber": "EK205",
+        "departTime": "09:45",
+        "arriveTime": "15:20",
+        "duration": "14 hours 35 minutes",
+        "aircraft": "Boeing 777",
+        "availableSeats": 0,
+        "capacity": {"F": 8, "J": 42, "Y": 310},
+        "seats": {"F": "-", "J": 0, "Y": 0},
+    },
+    {
+        "flightNumber": "EK207",
+        "departTime": "14:30",
+        "arriveTime": "20:10",
+        "duration": "14 hours 40 minutes",
+        "aircraft": "Airbus A380",
+        "availableSeats": 9,
+        "capacity": {"F": 14, "J": 76, "Y": 399},
+        "seats": {"F": "-", "J": 2, "Y": 9},
+    },
+]
+
 staff_travel_chunks = [
     {
         "id": "staff_travel_benefit_types",
