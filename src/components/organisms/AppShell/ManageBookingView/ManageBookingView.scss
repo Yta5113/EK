@@ -249,6 +249,7 @@
     // bottom nav) never visually overlaps the last card's Cancel button.
     padding-bottom: 64px;
 
+
     &__modal.app-card {
       padding: 20px;
     }
@@ -291,6 +292,9 @@
     &__actions {
       flex-direction: column;
       gap: 14px;
+      min-width: 48px;
+      min-height: 100px;
+      justify-content: center;
     }
   }
 }

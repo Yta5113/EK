@@ -3,10 +3,10 @@ import {
   ERROR_MESSAGES,
   SUGGESTED_QUESTIONS,
   TREKBOT_TEXT,
-} from "../../../data/resourceMap";
+} from "@config/resourceMap";
 import "./TrekBot.scss";
-import { sendTrekBotMessage } from "../../../services/trekBotService";
-import { createMessage } from "../../../utils/trekbot";
+import { sendTrekBotMessage } from "@services/trekBotService";
+import { createMessage } from "@utils/trekbot";
 
 const TrekBot = () => {
   const [isOpen, setIsOpen] = useState(false);

@@ -1,6 +1,7 @@
 import { createSlice } from "@reduxjs/toolkit";
 
 const initialState = {
+  bookings: [],
   checkoutDetails: null,
   confirmedBooking: null,
   isLoading: false,
@@ -11,6 +12,17 @@ const bookingSlice = createSlice({
   name: "booking",
   initialState,
   reducers: {
+    setBookings: (state, action) => {
+      state.bookings = action.payload;
+    },
+    addBooking: (state, action) => {
+      state.bookings.push(action.payload);
+    },
+    removeBooking: (state, action) => {
+      state.bookings = state.bookings.filter(
+        (booking) => booking.id !== action.payload
+      );
+    },
     setCheckoutDetails: (state, action) => {
       state.checkoutDetails = action.payload;
     },
@@ -30,6 +42,9 @@ const bookingSlice = createSlice({
 });
 
 export const {
+  setBookings,
+  addBooking,
+  removeBooking,
   setCheckoutDetails,
   setConfirmedBooking,
   clearConfirmedBooking,
@@ -37,6 +52,7 @@ export const {
   setBookingError,
 } = bookingSlice.actions;
 
+export const selectBookings = (state) => state.booking.bookings;
 export const selectCheckoutDetails = (state) => state.booking.checkoutDetails;
 export const selectConfirmedBooking = (state) => state.booking.confirmedBooking;
 export const selectBookingLoading = (state) => state.booking.isLoading;

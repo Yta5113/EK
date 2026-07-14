@@ -9,22 +9,6 @@
     gap: 14px;
   }
 
-  &__back,
-  &__filter {
-    border: 1px solid var(--color-border);
-    background: var(--color-surface);
-    color: var(--color-text);
-    border-radius: var(--radius-md);
-    padding: 10px 14px;
-    font-size: 13px;
-    font-weight: 900;
-    cursor: pointer;
-
-    &:hover {
-      border-color: var(--color-red);
-    }
-  }
-
   &__pill {
     padding: 8px 12px;
     background: var(--color-red);
@@ -281,38 +265,12 @@
     }
   }
 
-  &__select {
-    border: none;
-    background: var(--color-red);
-    color: #ffffff;
-    border-radius: var(--radius-md);
-    padding: 12px 18px;
-    font-size: 13px;
-    font-weight: 900;
-    cursor: pointer;
-
-    &:hover {
-      background: var(--color-emirates-red-dark);
-    }
-
-    &--disabled {
-      background: var(--color-surface-soft);
-      color: var(--color-muted);
-      cursor: not-allowed;
-    }
-  }
 }
 
 @media (max-width: 768px) {
   .flight-options-view {
     &__topbar {
       margin-bottom: 16px;
-    }
-
-    &__back,
-    &__filter {
-      padding: 9px 12px;
-      font-size: 12px;
     }
 
     &__header {
@@ -374,7 +332,9 @@
       gap: 14px;
     }
 
-    &__select {
+    // Compound selector so this reliably beats .app-button's own width
+    // regardless of CSS bundling order.
+    &__select.app-button {
       width: 100%;
     }
   }

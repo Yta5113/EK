@@ -5,6 +5,8 @@ export {
   TREKBOT_TEXT,
   PLAN_TRIP_TEXT,
   FLIGHT_OPTIONS_TEXT,
+  CHECKOUT_TEXT,
+  MANAGE_BOOKING_TEXT,
   PROFILE_TEXT,
 } from "../constants/appText";
 

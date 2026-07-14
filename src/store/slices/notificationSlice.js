@@ -1,5 +1,5 @@
 import { createSlice } from "@reduxjs/toolkit";
-import { NOTIFICATIONS } from "../../data/resourceMap";
+import { NOTIFICATIONS } from "@config/resourceMap";
 
 const initialState = {
   isOpen: false,

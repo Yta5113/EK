@@ -200,20 +200,10 @@
     }
   }
 
-  &__submit {
+  // Compound selector so this reliably beats .app-button's own width
+  // regardless of CSS bundling order.
+  &__submit.app-button {
     width: 100%;
-    height: 60px;
-    border: none;
-    border-radius: 22px;
-    background: var(--color-red);
-    color: #ffffff;
-    font-size: 16px;
-    font-weight: 900;
-    cursor: pointer;
-
-    &:hover {
-      filter: brightness(1.08);
-    }
   }
 }
 
@@ -359,12 +349,6 @@
         color: var(--color-text);
         font-size: 12px;
       }
-    }
-
-    &__submit {
-      height: 58px;
-      border-radius: 20px;
-      font-size: 16px;
     }
   }
 }

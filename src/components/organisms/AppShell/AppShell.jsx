@@ -3,33 +3,44 @@ import { useDispatch, useSelector } from "react-redux";
 import TrekBot from "../../molecules/TrekBot";
 import PlanTripView from "./PlanTripView";
 import FlightOptionsView from "./FlightOptionsView";
+import CheckoutView from "./CheckoutView";
+import ManageBookingView from "./ManageBookingView";
 import ProfileView from "./ProfileView";
 import "./AppShell.scss";
-import treksLogo from "../../../assets/treks-logo-horizontal.svg";
-import profileAvatar from "../../../assets/profile-avatar.png";
+import treksLogo from "@assets/treks-logo-horizontal.svg";
+import profileAvatar from "@assets/profile-avatar.png";
 import {
   selectActiveView,
   selectTheme,
   setActiveView,
   toggleTheme,
-} from "../../../store/slices/appSlice";
+} from "@store/slices/appSlice";
 import {
   selectSearchDetails,
   setSearchDetails,
-} from "../../../store/slices/tripSlice";
+  setSelectedFlight,
+  setFlightOptions,
+  setTripLoading,
+  setTripError,
+} from "@store/slices/tripSlice";
 import {
   selectIsNotificationOpen,
   selectNotifications,
   selectUnreadCount,
   toggleNotifications,
   closeNotifications,
-} from "../../../store/slices/notificationSlice";
+} from "@store/slices/notificationSlice";
+import { searchFlights } from "@services/flightService";
+import { MOCK_FLIGHT_OPTIONS } from "@config/resourceMap";
 
 const AppShell = () => {
   const dispatch = useDispatch();
   const activeView = useSelector(selectActiveView);
   const theme = useSelector(selectTheme);
   const searchDetails = useSelector(selectSearchDetails);
+
+  const isSearchActive =
+    activeView === "plan" || activeView === "options" || activeView === "checkout";
 
   const isNotificationOpen = useSelector(selectIsNotificationOpen);
   const notifications = useSelector(selectNotifications);
@@ -39,13 +50,31 @@ const AppShell = () => {
   localStorage.setItem("treks-theme", theme);
   } , [theme]);
 
-  const handleSearchFlights = (details) => {
+  const handleSearchFlights = async (details) => {
     dispatch(setSearchDetails(details));
     dispatch(setActiveView("options"));
+
+    dispatch(setTripLoading(true));
+    dispatch(setTripError(null));
+
+    try {
+      const flights = await searchFlights(details);
+      dispatch(setFlightOptions(flights));
+    } catch (error) {
+      dispatch(setFlightOptions(MOCK_FLIGHT_OPTIONS));
+      dispatch(setTripError(error.message));
+    } finally {
+      dispatch(setTripLoading(false));
+    }
   };
 
   const handleChangeSearch = () => {
     dispatch(setActiveView("plan"));
+  };
+
+  const handleSelectFlight = (flight) => {
+    dispatch(setSelectedFlight(flight));
+    dispatch(setActiveView("checkout"));
   };
 
   const handleToggleTheme = () => {
@@ -69,14 +98,26 @@ const AppShell = () => {
         <nav className="app-shell__nav">
           <button
             className={
-              activeView === "plan"
+              isSearchActive
                 ? "app-shell__nav-button app-shell__nav-button--active"
                 : "app-shell__nav-button"
             }
             onClick={() => dispatch(setActiveView("plan"))}
             type="button"
           >
-            Plan Trip
+            Search
+          </button>
+
+          <button
+            className={
+              activeView === "manageBooking"
+                ? "app-shell__nav-button app-shell__nav-button--active"
+                : "app-shell__nav-button"
+            }
+            onClick={() => dispatch(setActiveView("manageBooking"))}
+            type="button"
+          >
+            Manage Booking
           </button>
 
           <button
@@ -182,8 +223,13 @@ const AppShell = () => {
           <FlightOptionsView
             searchDetails={searchDetails}
             onChangeSearch={handleChangeSearch}
+            onSelectFlight={handleSelectFlight}
           />
         )}
+
+        {activeView === "checkout" && <CheckoutView />}
+
+        {activeView === "manageBooking" && <ManageBookingView />}
 
         {activeView === "profile" && <ProfileView />}
       </section>
@@ -191,7 +237,7 @@ const AppShell = () => {
       <nav className="app-shell__bottom-nav">
         <button
           className={
-            activeView === "plan"
+            isSearchActive
               ? "app-shell__bottom-button app-shell__bottom-button--active"
               : "app-shell__bottom-button"
           }
@@ -199,21 +245,20 @@ const AppShell = () => {
           type="button"
         >
           <span>⌂</span>
-          Home
+          Search
         </button>
 
         <button
           className={
-            activeView === "options"
+            activeView === "manageBooking"
               ? "app-shell__bottom-button app-shell__bottom-button--active"
               : "app-shell__bottom-button"
           }
-          onClick={() => dispatch(setActiveView("options"))}
+          onClick={() => dispatch(setActiveView("manageBooking"))}
           type="button"
-          disabled={!searchDetails}
         >
-          <span>▣</span>
-          Flights
+          <span>▤</span>
+          Manage Booking
         </button>
 
         <button

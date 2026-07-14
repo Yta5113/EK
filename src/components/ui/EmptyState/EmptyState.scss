@@ -1,0 +1,52 @@
+.empty-state {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+  padding: 48px 32px;
+  text-align: center;
+  display: grid;
+  justify-items: center;
+  gap: 14px;
+
+  &__eyebrow {
+    margin: 0;
+    color: var(--color-red);
+    font-size: 13px;
+    font-weight: 900;
+    letter-spacing: 3px;
+  }
+
+  &__title {
+    margin: 0;
+    color: var(--color-text);
+    font-size: 28px;
+    font-weight: 900;
+  }
+
+  &__description {
+    margin: 0;
+    max-width: 420px;
+    color: var(--color-muted);
+    font-size: 15px;
+    line-height: 1.55;
+  }
+
+  // Compound selector so this reliably beats .app-button's own padding/width
+  // regardless of CSS bundling order between EmptyState and AppButton.
+  &__action.app-button {
+    width: auto;
+    padding: 0 28px;
+    margin-top: 8px;
+  }
+}
+
+@media (max-width: 768px) {
+  .empty-state {
+    padding: 32px 20px;
+
+    &__action.app-button {
+      width: 100%;
+    }
+  }
+}

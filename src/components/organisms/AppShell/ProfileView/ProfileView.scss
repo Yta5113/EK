@@ -1,36 +1,7 @@
 .profile-view {
   color: var(--color-text);
 
-  &__intro {
-    margin-bottom: 24px;
-  }
-
-  &__eyebrow {
-    margin: 0 0 10px;
-    color: var(--color-red);
-    font-size: 13px;
-    font-weight: 900;
-    letter-spacing: 3px;
-  }
-
-  &__title {
-    margin: 0;
-    color: var(--color-text);
-    font-size: 48px;
-    line-height: 1.05;
-    letter-spacing: -1.5px;
-  }
-
-  &__card {
-    background: var(--color-surface);
-    border: 1px solid var(--color-border);
-    border-radius: 28px;
-    color: var(--color-text);
-    box-shadow: var(--shadow-soft);
-  }
-
   &__card--main {
-    padding: 22px;
     display: flex;
     align-items: center;
     gap: 18px;
@@ -94,7 +65,6 @@
 
   &__stat-card {
     min-height: 150px;
-    padding: 22px;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -123,29 +93,7 @@
 
 @media (max-width: 768px) {
   .profile-view {
-    &__intro {
-      margin-bottom: 18px;
-    }
-
-    &__eyebrow {
-      font-size: 12px;
-      letter-spacing: 2px;
-    }
-
-    &__title {
-      font-size: 38px;
-      line-height: 1.08;
-    }
-
-    &__card {
-      border-radius: 24px;
-      background: var(--color-surface);
-      border: 1px solid var(--color-border);
-      box-shadow: none;
-    }
-
     &__card--main {
-      padding: 18px;
       gap: 14px;
       align-items: center;
       margin-bottom: 16px;
@@ -183,7 +131,6 @@
 
     &__stat-card {
       min-height: 132px;
-      padding: 16px;
 
       p {
         font-size: 12px;

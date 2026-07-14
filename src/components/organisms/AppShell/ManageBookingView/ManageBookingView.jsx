@@ -1,21 +1,21 @@
 import { useState } from "react";
 import { useDispatch, useSelector } from "react-redux";
 import "./ManageBookingView.scss";
-import { MANAGE_BOOKING_TEXT } from "../../../../data/resourceMap";
-import { setActiveView } from "../../../../store/slices/appSlice";
-import { clearTripSearch } from "../../../../store/slices/tripSlice";
+import { MANAGE_BOOKING_TEXT } from "@config/resourceMap";
+import { setActiveView } from "@store/slices/appSlice";
+import { clearTripSearch } from "@store/slices/tripSlice";
 import {
   selectBookings,
   selectConfirmedBooking,
   clearConfirmedBooking,
   removeBooking,
-} from "../../../../store/slices/bookingSlice";
-import { cancelBooking } from "../../../../services/bookingService";
-import AppCard from "../../../ui/AppCard";
-import AppButton from "../../../ui/AppButton";
-import StatusBadge from "../../../ui/StatusBadge";
-import SectionHeader from "../../../ui/SectionHeader";
-import EmptyState from "../../../ui/EmptyState";
+} from "@store/slices/bookingSlice";
+import { cancelBooking } from "@services/bookingService";
+import AppCard from "@atoms/AppCard";
+import AppButton from "@atoms/AppButton";
+import StatusBadge from "@atoms/StatusBadge";
+import SectionHeader from "@atoms/SectionHeader";
+import EmptyState from "@atoms/EmptyState";
 
 const formatConfirmedAt = (confirmedAt) => {
   if (!confirmedAt) {

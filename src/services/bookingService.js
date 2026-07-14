@@ -11,6 +11,18 @@ export const createBooking = async ({
   });
 };
 
+export const getBookings = async () => {
+  return apiClient("/bookings");
+};
+
+export const cancelBooking = async (bookingId) => {
+  return apiClient(`/bookings/${encodeURIComponent(bookingId)}`, {
+    method: "DELETE",
+  });
+};
+
+// Legacy single-booking endpoints, kept for backward compatibility.
+// Not used by the current multi-booking UI — prefer getBookings/cancelBooking.
 export const getCurrentBooking = async () => {
   return apiClient("/bookings/current");
 };

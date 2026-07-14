@@ -4,8 +4,9 @@ import {
   PLAN_TRIP_FIELDS,
   PLAN_TRIP_TEXT,
   TRIP_TYPES,
-} from "../../../../data/resourceMap";
-import { searchEmiratesAirports } from "../../../../services/airportService";
+} from "@config/resourceMap";
+import { searchEmiratesAirports } from "@services/airportService";
+import AppButton from "@atoms/AppButton";
 
 const PlanTripView = ({ onSearchFlights }) => {
   const [formData, setFormData] = useState({
@@ -213,9 +214,13 @@ const PlanTripView = ({ onSearchFlights }) => {
           <span>{formData.cabinClass}</span>
         </div>
 
-        <button className="plan-trip-view__submit" type="submit">
+        <AppButton
+          variant="primary"
+          type="submit"
+          className="plan-trip-view__submit"
+        >
           {PLAN_TRIP_TEXT.submitLabel}
-        </button>
+        </AppButton>
       </form>
     </section>
   );

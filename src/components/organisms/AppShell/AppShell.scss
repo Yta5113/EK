@@ -16,7 +16,6 @@
   &--light &__notification-button {
   background: #333333;
   color: #d8d8d8;
-  border-color: #d8d8d8;
 }
 
 &--light &__notification-dot {
@@ -151,6 +150,7 @@
       width: 100%;
       height: 100%;
       object-fit: contain;
+      object-position: left center;
       display: block;
     }
   }
