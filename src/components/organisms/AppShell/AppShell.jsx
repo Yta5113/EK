@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 import { useDispatch, useSelector } from "react-redux";
-import TrekBot from "../../molecules/TrekBot";
+import TrekBot from "@common/TrekBot";
 import PlanTripView from "./PlanTripView";
 import FlightOptionsView from "./FlightOptionsView";
 import CheckoutView from "./CheckoutView";
