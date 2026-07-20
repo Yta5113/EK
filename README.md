@@ -14,3 +14,12 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+## Backend data & knowledge base
+
+TrekBot's staff travel answers are backed by two layers, kept intentionally separate:
+
+- `backend/data/source-documents/StaffTravelManual.pdf` — the original source document. It is **not** read at runtime and is git-ignored (see `backend/.gitignore`) because it may contain confidential company content. It exists in the repo structure purely as a reference for whoever curates the knowledge base.
+- `backend/data/staff_travel_knowledge.json` — the searchable POC knowledge layer. It contains short, manually distilled text chunks (with section/page references back to the PDF) that `backend/services/staff_travel_service.py` loads and searches at request time. This file **is** committed, since it only contains non-sensitive policy summaries suitable for a POC.
+
+`backend/main.py`'s `/chat` endpoint calls into `staff_travel_service.py` to search the JSON knowledge base; it never parses the PDF. If the PDF is updated, the knowledge base JSON must be updated by hand (or via a future ingestion step) to keep TrekBot's answers in sync.
