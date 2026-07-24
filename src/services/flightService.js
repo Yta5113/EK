@@ -15,3 +15,19 @@ export const searchFlights = async ({
 
   return apiClient(`/flights${query ? `?${query}` : ""}`);
 };
+
+export const getAvailabilityCalendar = async ({
+  departure,
+  destination,
+  month,
+} = {}) => {
+  const params = new URLSearchParams();
+
+  if (departure) params.set("departure", departure);
+  if (destination) params.set("destination", destination);
+  if (month) params.set("month", month);
+
+  const query = params.toString();
+
+  return apiClient(`/availability-calendar${query ? `?${query}` : ""}`);
+};

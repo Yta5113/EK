@@ -9,8 +9,10 @@ import {
   selectFlightOptions,
   selectTripLoading,
   selectTripError,
+  selectCurrentSelectionLeg,
 } from "@store/slices/tripSlice";
 import AppButton from "@atoms/AppButton";
+import EmptyState from "@atoms/EmptyState";
 
 const FlightOptionsView = ({ searchDetails, onChangeSearch, onSelectFlight }) => {
   const details = searchDetails || {
@@ -24,11 +26,22 @@ const FlightOptionsView = ({ searchDetails, onChangeSearch, onSelectFlight }) =>
   const flightOptions = useSelector(selectFlightOptions);
   const isLoading = useSelector(selectTripLoading);
   const error = useSelector(selectTripError);
+  const currentSelectionLeg = useSelector(selectCurrentSelectionLeg);
 
-  const flights =
-    flightOptions && flightOptions.length > 0
-      ? flightOptions
-      : MOCK_FLIGHT_OPTIONS;
+  const hasResults = flightOptions && flightOptions.length > 0;
+  const flights = hasResults ? flightOptions : error ? MOCK_FLIGHT_OPTIONS : [];
+  const showNoResults = !isLoading && !error && flights.length === 0;
+
+  const isReturnTrip =
+    details.tripType === "Return" && Boolean(details.returningDate);
+  const legHeading = isReturnTrip
+    ? currentSelectionLeg === "return"
+      ? "Select return flight"
+      : "Select outbound flight"
+    : null;
+  const noResultsDescription = legHeading
+    ? `No ${currentSelectionLeg} flights found for this date. Try another available date from the calendar.`
+    : FLIGHT_OPTIONS_TEXT.noResultsDescription;
 
   return (
     <section className="flight-options-view">
@@ -52,7 +65,7 @@ const FlightOptionsView = ({ searchDetails, onChangeSearch, onSelectFlight }) =>
             {FLIGHT_OPTIONS_TEXT.eyebrow}
           </p>
           <h1 className="flight-options-view__title">
-            {FLIGHT_OPTIONS_TEXT.title}
+            {legHeading || FLIGHT_OPTIONS_TEXT.title}
           </h1>
           <p className="flight-options-view__route">
             {details.departure} to {details.destination} · {details.cabinClass}
@@ -72,6 +85,13 @@ const FlightOptionsView = ({ searchDetails, onChangeSearch, onSelectFlight }) =>
 
       {isLoading ? (
         <p className="flight-options-view__route">Loading flight options...</p>
+      ) : showNoResults ? (
+        <EmptyState
+          title={FLIGHT_OPTIONS_TEXT.noResultsTitle}
+          description={noResultsDescription}
+          actionLabel={FLIGHT_OPTIONS_TEXT.changeSearchLabel}
+          onAction={onChangeSearch}
+        />
       ) : (
         <div className="flight-options-view__list">
           {flights.map((flight) => {
@@ -115,23 +135,33 @@ const FlightOptionsView = ({ searchDetails, onChangeSearch, onSelectFlight }) =>
                     </div>
                   </div>
 
-                  <div className="flight-options-view__availability">
-                    <div className="flight-options-view__availability-labels">
-                      <strong>Cabin Class</strong>
-                      <span>Capacity</span>
-                      <span>Seats Available</span>
-                    </div>
+                  {flight.capacity ? (
+                    <div className="flight-options-view__availability">
+                      <div className="flight-options-view__availability-labels">
+                        <strong>Cabin Class</strong>
+                        <span>Capacity</span>
+                        <span>Seats Available</span>
+                      </div>
 
-                    <div className="flight-options-view__seat-grid">
-                      {["F", "J", "Y"].map((cabin) => (
-                        <div key={cabin} className="flight-options-view__seat-column">
-                          <strong>{cabin}</strong>
-                          <span>{flight.capacity[cabin]}</span>
-                          <span>{flight.seats[cabin]}</span>
-                        </div>
-                      ))}
+                      <div className="flight-options-view__seat-grid">
+                        {["F", "J", "Y"].map((cabin) => (
+                          <div key={cabin} className="flight-options-view__seat-column">
+                            <strong>{cabin}</strong>
+                            <span>{flight.capacity[cabin]}</span>
+                            <span>{flight.seats[cabin]}</span>
+                          </div>
+                        ))}
+                      </div>
                     </div>
-                  </div>
+                  ) : (
+                    <div className="flight-options-view__availability">
+                      <div className="flight-options-view__availability-labels">
+                        <strong>Staff Travel Probability</strong>
+                        <span>{flight.probabilityLabel}</span>
+                        <span>{flight.terminal}</span>
+                      </div>
+                    </div>
+                  )}
                 </div>
 
                 <div className="flight-options-view__footer">

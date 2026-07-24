@@ -1,0 +1,2314 @@
+[
+  {
+    "origin": "ABJ",
+    "destination": "ACC",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "ACC",
+    "destination": "ABJ",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "ACC",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "ADD",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "332"
+  },
+  {
+    "origin": "ADL",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "AKL",
+    "destination": "BNE",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388"
+  },
+  {
+    "origin": "AKL",
+    "destination": "MEL",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388"
+  },
+  {
+    "origin": "AKL",
+    "destination": "SYD",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388"
+  },
+  {
+    "origin": "ALG",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "AMD",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "332"
+  },
+  {
+    "origin": "AMM",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "773 77W 772"
+  },
+  {
+    "origin": "AMS",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388"
+  },
+  {
+    "origin": "ARN",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "ATH",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "BAH",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "332 772 773"
+  },
+  {
+    "origin": "BCN",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388"
+  },
+  {
+    "origin": "BEY",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "773"
+  },
+  {
+    "origin": "BGW",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "332"
+  },
+  {
+    "origin": "BHX",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "BKK",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388 77W"
+  },
+  {
+    "origin": "BKK",
+    "destination": "HKG",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388"
+  },
+  {
+    "origin": "BKK",
+    "destination": "SYD",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "BLR",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "773"
+  },
+  {
+    "origin": "BNE",
+    "destination": "AKL",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388"
+  },
+  {
+    "origin": "BNE",
+    "destination": "BKQ",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "DH4"
+  },
+  {
+    "origin": "BNE",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388"
+  },
+  {
+    "origin": "BNE",
+    "destination": "LRE",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "DH4"
+  },
+  {
+    "origin": "BNE",
+    "destination": "ROK",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "DH8 DH4"
+  },
+  {
+    "origin": "BNE",
+    "destination": "SIN",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "BOM",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W 772 73H 332 773"
+  },
+  {
+    "origin": "BOS",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77L"
+  },
+  {
+    "origin": "BSR",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "332"
+  },
+  {
+    "origin": "CAI",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "773 772"
+  },
+  {
+    "origin": "CAN",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "CCJ",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "332 772"
+  },
+  {
+    "origin": "CCU",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "332"
+  },
+  {
+    "origin": "CDG",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W 388"
+  },
+  {
+    "origin": "CGK",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "CHC",
+    "destination": "SYD",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "CMB",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "CMB",
+    "destination": "MLE",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "773"
+  },
+  {
+    "origin": "CMN",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "CNS",
+    "destination": "GOV",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "717"
+  },
+  {
+    "origin": "COK",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "772 773 332"
+  },
+  {
+    "origin": "CPH",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "CPT",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DAC",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DAR",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "773"
+  },
+  {
+    "origin": "DEL",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "773 772 73H 77W"
+  },
+  {
+    "origin": "DFW",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77L"
+  },
+  {
+    "origin": "DKR",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "343"
+  },
+  {
+    "origin": "DME",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388"
+  },
+  {
+    "origin": "DMM",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "332 773 772"
+  },
+  {
+    "origin": "DOH",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "772 77W 773 332"
+  },
+  {
+    "origin": "DRW",
+    "destination": "ASP",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "717"
+  },
+  {
+    "origin": "DRW",
+    "destination": "GOV",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "717"
+  },
+  {
+    "origin": "DUB",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DUR",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DUS",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "ACC",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "ADD",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "332"
+  },
+  {
+    "origin": "DXB",
+    "destination": "ADL",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "ALG",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "AMD",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "332"
+  },
+  {
+    "origin": "DXB",
+    "destination": "AMM",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "773 77W 772"
+  },
+  {
+    "origin": "DXB",
+    "destination": "AMS",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388"
+  },
+  {
+    "origin": "DXB",
+    "destination": "ARN",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "ATH",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "BAH",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "332 772 773"
+  },
+  {
+    "origin": "DXB",
+    "destination": "BCN",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388"
+  },
+  {
+    "origin": "DXB",
+    "destination": "BEY",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "773"
+  },
+  {
+    "origin": "DXB",
+    "destination": "BGW",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "332"
+  },
+  {
+    "origin": "DXB",
+    "destination": "BHX",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "BKK",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388 77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "BLR",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "773"
+  },
+  {
+    "origin": "DXB",
+    "destination": "BNE",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388"
+  },
+  {
+    "origin": "DXB",
+    "destination": "BOM",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "772 332 77W 73H 773"
+  },
+  {
+    "origin": "DXB",
+    "destination": "BOS",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77L"
+  },
+  {
+    "origin": "DXB",
+    "destination": "BSR",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "332"
+  },
+  {
+    "origin": "DXB",
+    "destination": "CAI",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "773 772"
+  },
+  {
+    "origin": "DXB",
+    "destination": "CAN",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "CCJ",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "332 772"
+  },
+  {
+    "origin": "DXB",
+    "destination": "CCU",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "332"
+  },
+  {
+    "origin": "DXB",
+    "destination": "CDG",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W 388"
+  },
+  {
+    "origin": "DXB",
+    "destination": "CGK",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "CMB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "CMN",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "COK",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "772 773 332"
+  },
+  {
+    "origin": "DXB",
+    "destination": "CPH",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "CPT",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "DAC",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "DAR",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "773"
+  },
+  {
+    "origin": "DXB",
+    "destination": "DEL",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "772 73H 77W 773"
+  },
+  {
+    "origin": "DXB",
+    "destination": "DFW",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77L"
+  },
+  {
+    "origin": "DXB",
+    "destination": "DKR",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "343"
+  },
+  {
+    "origin": "DXB",
+    "destination": "DME",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388"
+  },
+  {
+    "origin": "DXB",
+    "destination": "DMM",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "332 773 772"
+  },
+  {
+    "origin": "DXB",
+    "destination": "DOH",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "772 77W 773 332"
+  },
+  {
+    "origin": "DXB",
+    "destination": "DUB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "DUR",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "DUS",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "EBB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "345"
+  },
+  {
+    "origin": "DXB",
+    "destination": "EBL",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "332"
+  },
+  {
+    "origin": "DXB",
+    "destination": "FCO",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388 77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "FRA",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "GIG",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "GLA",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W 77L"
+  },
+  {
+    "origin": "DXB",
+    "destination": "GRU",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "GVA",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77L 77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "HAM",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "HKG",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388 77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "HKT",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "HND",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77L"
+  },
+  {
+    "origin": "DXB",
+    "destination": "HYD",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "772 332"
+  },
+  {
+    "origin": "DXB",
+    "destination": "IAD",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "IAH",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "ICN",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388"
+  },
+  {
+    "origin": "DXB",
+    "destination": "IKA",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "772 77W 332"
+  },
+  {
+    "origin": "DXB",
+    "destination": "ISB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "IST",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "JED",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388"
+  },
+  {
+    "origin": "DXB",
+    "destination": "JFK",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388"
+  },
+  {
+    "origin": "DXB",
+    "destination": "JNB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "KBL",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "345"
+  },
+  {
+    "origin": "DXB",
+    "destination": "KBP",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "345"
+  },
+  {
+    "origin": "DXB",
+    "destination": "KHI",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "KIX",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "KRT",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "332"
+  },
+  {
+    "origin": "DXB",
+    "destination": "KUL",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W 773"
+  },
+  {
+    "origin": "DXB",
+    "destination": "KWI",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W 772 332 773"
+  },
+  {
+    "origin": "DXB",
+    "destination": "LAD",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W 332 77L"
+  },
+  {
+    "origin": "DXB",
+    "destination": "LAX",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388"
+  },
+  {
+    "origin": "DXB",
+    "destination": "LCA",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "773"
+  },
+  {
+    "origin": "DXB",
+    "destination": "LED",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77L 77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "LGW",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W 388"
+  },
+  {
+    "origin": "DXB",
+    "destination": "LHE",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "LHR",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388"
+  },
+  {
+    "origin": "DXB",
+    "destination": "LIS",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "LOS",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "LUN",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "343"
+  },
+  {
+    "origin": "DXB",
+    "destination": "LYS",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77L"
+  },
+  {
+    "origin": "DXB",
+    "destination": "MAA",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W 772 332 773"
+  },
+  {
+    "origin": "DXB",
+    "destination": "MAD",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "MAN",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W 388"
+  },
+  {
+    "origin": "DXB",
+    "destination": "MCT",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "738 332 E75 73H 77W 772 E90"
+  },
+  {
+    "origin": "DXB",
+    "destination": "MED",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "332"
+  },
+  {
+    "origin": "DXB",
+    "destination": "MEL",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388"
+  },
+  {
+    "origin": "DXB",
+    "destination": "MLA",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "773"
+  },
+  {
+    "origin": "DXB",
+    "destination": "MLE",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "773 77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "MNL",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "MRU",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388 77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "MUC",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388"
+  },
+  {
+    "origin": "DXB",
+    "destination": "MXP",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W 773"
+  },
+  {
+    "origin": "DXB",
+    "destination": "NBO",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W 77L"
+  },
+  {
+    "origin": "DXB",
+    "destination": "NCE",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "NCL",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "NRT",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "PEK",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388 77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "PER",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "PEW",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "772 332"
+  },
+  {
+    "origin": "DXB",
+    "destination": "PRG",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "PVG",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388 77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "RUH",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W 773 772"
+  },
+  {
+    "origin": "DXB",
+    "destination": "SAH",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "332"
+  },
+  {
+    "origin": "DXB",
+    "destination": "SEA",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "SEZ",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "SFO",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "SGN",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "772"
+  },
+  {
+    "origin": "DXB",
+    "destination": "SIN",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W 388"
+  },
+  {
+    "origin": "DXB",
+    "destination": "SKT",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "332"
+  },
+  {
+    "origin": "DXB",
+    "destination": "SYD",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388"
+  },
+  {
+    "origin": "DXB",
+    "destination": "TPE",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "TRV",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "332"
+  },
+  {
+    "origin": "DXB",
+    "destination": "TUN",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "773"
+  },
+  {
+    "origin": "DXB",
+    "destination": "VCE",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "VIE",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "DXB",
+    "destination": "WAW",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "332"
+  },
+  {
+    "origin": "DXB",
+    "destination": "YYZ",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388"
+  },
+  {
+    "origin": "DXB",
+    "destination": "ZRH",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388 77W"
+  },
+  {
+    "origin": "EBB",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "345"
+  },
+  {
+    "origin": "EBL",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "332"
+  },
+  {
+    "origin": "EZE",
+    "destination": "GIG",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "FCO",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388 77W"
+  },
+  {
+    "origin": "FRA",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "GIG",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "GIG",
+    "destination": "EZE",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "GLA",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W 77L"
+  },
+  {
+    "origin": "GRU",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "GVA",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77L 77W"
+  },
+  {
+    "origin": "HAM",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "HKG",
+    "destination": "BKK",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388"
+  },
+  {
+    "origin": "HKG",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388 77W"
+  },
+  {
+    "origin": "HKT",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "HND",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77L"
+  },
+  {
+    "origin": "HRE",
+    "destination": "LUN",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "343"
+  },
+  {
+    "origin": "HYD",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "332 772"
+  },
+  {
+    "origin": "IAD",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "IAH",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "ICN",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388"
+  },
+  {
+    "origin": "IKA",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "772 77W 332"
+  },
+  {
+    "origin": "ISB",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "IST",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "JED",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388"
+  },
+  {
+    "origin": "JFK",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388"
+  },
+  {
+    "origin": "JFK",
+    "destination": "MXP",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "JNB",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "KBL",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "345"
+  },
+  {
+    "origin": "KBP",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "345"
+  },
+  {
+    "origin": "KHI",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "KIX",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "KRT",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "332"
+  },
+  {
+    "origin": "KUL",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "773 77W"
+  },
+  {
+    "origin": "KUL",
+    "destination": "MEL",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "KWI",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W 772 332 773"
+  },
+  {
+    "origin": "LAD",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W 77L"
+  },
+  {
+    "origin": "LAX",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388"
+  },
+  {
+    "origin": "LCA",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "773"
+  },
+  {
+    "origin": "LCA",
+    "destination": "MLA",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "773"
+  },
+  {
+    "origin": "LED",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77L 77W"
+  },
+  {
+    "origin": "LGW",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W 388"
+  },
+  {
+    "origin": "LHE",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "LHR",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388"
+  },
+  {
+    "origin": "LIS",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "LOS",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "LUN",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "343"
+  },
+  {
+    "origin": "LUN",
+    "destination": "HRE",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "343"
+  },
+  {
+    "origin": "LYS",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77L"
+  },
+  {
+    "origin": "MAA",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "332 77W 772 773"
+  },
+  {
+    "origin": "MAD",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "MAN",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W 388"
+  },
+  {
+    "origin": "MCT",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "738 332 E75 73H 77W 772 E90 73G"
+  },
+  {
+    "origin": "MED",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "332"
+  },
+  {
+    "origin": "MEL",
+    "destination": "AKL",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388"
+  },
+  {
+    "origin": "MEL",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388"
+  },
+  {
+    "origin": "MEL",
+    "destination": "KUL",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "MEL",
+    "destination": "SIN",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "MEL",
+    "destination": "WLG",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "73H"
+  },
+  {
+    "origin": "MLA",
+    "destination": "LCA",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "773"
+  },
+  {
+    "origin": "MLA",
+    "destination": "TIP",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "773"
+  },
+  {
+    "origin": "MLE",
+    "destination": "CMB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "773"
+  },
+  {
+    "origin": "MLE",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "773 77W"
+  },
+  {
+    "origin": "MNL",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "MRU",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388 77W"
+  },
+  {
+    "origin": "MUC",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388"
+  },
+  {
+    "origin": "MXP",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W 773"
+  },
+  {
+    "origin": "MXP",
+    "destination": "JFK",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "NBO",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W 77L"
+  },
+  {
+    "origin": "NCE",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "NCL",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "NRT",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "PEK",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W 388"
+  },
+  {
+    "origin": "PER",
+    "destination": "ASP",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "717"
+  },
+  {
+    "origin": "PER",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "PER",
+    "destination": "SIN",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "332"
+  },
+  {
+    "origin": "PEW",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "772 332"
+  },
+  {
+    "origin": "PRG",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "PVG",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388 77W"
+  },
+  {
+    "origin": "ROK",
+    "destination": "BNE",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "DH8 DH4"
+  },
+  {
+    "origin": "RUH",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W 773 772"
+  },
+  {
+    "origin": "SAH",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "332"
+  },
+  {
+    "origin": "SEA",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "SEZ",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "SFO",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "SGN",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "772"
+  },
+  {
+    "origin": "SIN",
+    "destination": "BNE",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "SIN",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W 388"
+  },
+  {
+    "origin": "SIN",
+    "destination": "MEL",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "SIN",
+    "destination": "PER",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "332"
+  },
+  {
+    "origin": "SIN",
+    "destination": "SYD",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "333 744"
+  },
+  {
+    "origin": "SKT",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "332"
+  },
+  {
+    "origin": "SYD",
+    "destination": "AKL",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388"
+  },
+  {
+    "origin": "SYD",
+    "destination": "BKK",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "SYD",
+    "destination": "CHC",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "SYD",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388"
+  },
+  {
+    "origin": "SYD",
+    "destination": "SIN",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "333 744"
+  },
+  {
+    "origin": "SYD",
+    "destination": "WLG",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "73H"
+  },
+  {
+    "origin": "SYD",
+    "destination": "ZQN",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "73H"
+  },
+  {
+    "origin": "TIP",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "773"
+  },
+  {
+    "origin": "TPE",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "TRV",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "332"
+  },
+  {
+    "origin": "TUN",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "773"
+  },
+  {
+    "origin": "VCE",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "VIE",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "77W"
+  },
+  {
+    "origin": "WAW",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "332"
+  },
+  {
+    "origin": "WLG",
+    "destination": "MEL",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "73H"
+  },
+  {
+    "origin": "WLG",
+    "destination": "SYD",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "73H"
+  },
+  {
+    "origin": "YYZ",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388"
+  },
+  {
+    "origin": "ZQN",
+    "destination": "SYD",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "73H"
+  },
+  {
+    "origin": "ZRH",
+    "destination": "DXB",
+    "airline": "EK",
+    "airlineName": "Emirates",
+    "stops": 0,
+    "equipment": "388 77W"
+  }
+]

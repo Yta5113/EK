@@ -2,12 +2,12 @@ import { apiClient } from "./apiClient";
 
 export const createBooking = async ({
   searchDetails,
-  selectedFlight,
+  flightLegs,
   checkoutDetails,
 }) => {
   return apiClient("/bookings", {
     method: "POST",
-    body: JSON.stringify({ searchDetails, selectedFlight, checkoutDetails }),
+    body: JSON.stringify({ searchDetails, flightLegs, checkoutDetails }),
   });
 };
 

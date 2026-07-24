@@ -19,9 +19,9 @@ const ProfileView = () => {
         </div>
 
         <div className="profile-view__user-info">
-          <h2>Yousef Thani</h2>
-          <p>Frontend Engineering Intern · TREKS Team</p>
-          <span>Product Delivery</span>
+          <h2>Mohammed Ahmed</h2>
+          <p>S233412</p>
+          <span>Software Developer</span>
         </div>
       </AppCard>
 
@@ -33,9 +33,9 @@ const ProfileView = () => {
         </AppCard>
 
         <AppCard className="profile-view__stat-card">
-          <p>Calendar year allowance</p>
-          <h3>10 tickets</h3>
-          <span>remaining</span>
+          <p>Grade</p>
+          <h3>EK.08</h3>
+          <span>-</span>
         </AppCard>
 
         <AppCard className="profile-view__stat-card">

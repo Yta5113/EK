@@ -8,6 +8,8 @@ import "./TrekBot.scss";
 import { sendTrekBotMessage } from "@services/trekBotService";
 import { createMessage } from "@utils/trekbot";
 
+const TYPING_INTERVAL_MS = 15;
+
 const TrekBot = () => {
   const [isOpen, setIsOpen] = useState(false);
 
@@ -20,14 +22,51 @@ const TrekBot = () => {
 
   const [inputValue, setInputValue] = useState("");
   const [isLoading, setIsLoading] = useState(false);
+  const [isTyping, setIsTyping] = useState(false);
 
   const chatBodyRef = useRef(null);
+  const typingIntervalRef = useRef(null);
 
   useEffect(() => {
     if (chatBodyRef.current) {
       chatBodyRef.current.scrollTop = chatBodyRef.current.scrollHeight;
     }
   }, [messages, isLoading, isOpen]);
+
+  useEffect(() => {
+    return () => {
+      if (typingIntervalRef.current) {
+        clearInterval(typingIntervalRef.current);
+      }
+    };
+  }, []);
+
+  const typeAssistantMessage = (fullText) => {
+    const assistantMessage = createMessage({ sender: "assistant", text: "" });
+
+    setMessages((previousMessages) => [...previousMessages, assistantMessage]);
+    setIsTyping(true);
+
+    let currentIndex = 0;
+
+    typingIntervalRef.current = setInterval(() => {
+      currentIndex += 1;
+
+      setMessages((previousMessages) =>
+        previousMessages.map((message) =>
+          message.id === assistantMessage.id
+            ? { ...message, text: fullText.slice(0, currentIndex) }
+            : message
+        )
+      );
+
+      if (currentIndex >= fullText.length) {
+        clearInterval(typingIntervalRef.current);
+        typingIntervalRef.current = null;
+        setIsTyping(false);
+      }
+    }, TYPING_INTERVAL_MS);
+  };
 
   const handleInputChange = (event) => {
     setInputValue(event.target.value);
@@ -36,7 +75,7 @@ const TrekBot = () => {
   const handleSendMessage = async (suggestedQuestion) => {
   const messageToSend = suggestedQuestion || inputValue;
 
-  if (messageToSend.trim() === "") {
+  if (messageToSend.trim() === "" || isLoading || isTyping) {
     return;
   }
 
@@ -55,29 +94,24 @@ const TrekBot = () => {
       history: [...messages, userMessage],
     });
 
-    const assistantMessage = createMessage({
-      sender: "assistant",
-      text: data.reply || ERROR_MESSAGES.notFound,
-    });
-
-    setMessages((previousMessages) => [
-      ...previousMessages,
-      assistantMessage,
-    ]);
+    setIsLoading(false);
+    typeAssistantMessage(data.reply || ERROR_MESSAGES.notFound);
   } catch {
+    setIsLoading(false);
+
     const errorMessage = createMessage({
       sender: "assistant",
       text: ERROR_MESSAGES.backendConnection,
     });
 
     setMessages((previousMessages) => [...previousMessages, errorMessage]);
-  } finally {
-    setIsLoading(false);
   }
   };
 
+  const isBusy = isLoading || isTyping;
+
   const handleKeyDown = (event) => {
-    if (event.key === "Enter" && !isLoading) {
+    if (event.key === "Enter" && !isBusy) {
       handleSendMessage();
     }
   };
@@ -140,7 +174,7 @@ const TrekBot = () => {
                 key={question}
                 className="trek-bot-popup__suggestion"
                 onClick={() => handleSendMessage(question)}
-                disabled={isLoading}
+                disabled={isBusy}
                 type="button"
               >
                 {question}
@@ -156,16 +190,16 @@ const TrekBot = () => {
               value={inputValue}
               onChange={handleInputChange}
               onKeyDown={handleKeyDown}
-              disabled={isLoading}
+              disabled={isBusy}
             />
 
             <button
               className="trek-bot-popup__send"
               onClick={() => handleSendMessage()}
-              disabled={isLoading}
+              disabled={isBusy}
               type="button"
             >
-              {isLoading ? TREKBOT_TEXT.sendingLabel : TREKBOT_TEXT.sendLabel}
+              {isBusy ? TREKBOT_TEXT.sendingLabel : TREKBOT_TEXT.sendLabel}
             </button>
           </footer>
         </section>

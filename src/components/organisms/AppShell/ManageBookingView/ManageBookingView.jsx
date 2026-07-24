@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { Fragment, useState } from "react";
 import { useDispatch, useSelector } from "react-redux";
 import "./ManageBookingView.scss";
 import { MANAGE_BOOKING_TEXT } from "@config/resourceMap";
@@ -45,6 +45,32 @@ const formatTravelDate = (dateString) => {
     month: "short",
     year: "numeric",
   });
+};
+
+const legsFromBooking = (booking) => {
+  if (booking.flightLegs?.length) {
+    return booking.flightLegs;
+  }
+
+  if (booking.selectedFlight) {
+    return [
+      {
+        legType: "outbound",
+        flightNumber: booking.selectedFlight.flightNumber,
+        departure: booking.selectedFlight.departure || booking.searchDetails?.departure,
+        destination:
+          booking.selectedFlight.destination || booking.searchDetails?.destination,
+        departingDate:
+          booking.selectedFlight.departingDate || booking.searchDetails?.departingDate,
+        departTime: booking.selectedFlight.departTime,
+        arriveTime: booking.selectedFlight.arriveTime,
+        aircraft: booking.selectedFlight.aircraft,
+        availabilityStatus: booking.selectedFlight.availabilityStatus,
+      },
+    ];
+  }
+
+  return [];
 };
 
 const ManageBookingView = () => {
@@ -128,11 +154,11 @@ const ManageBookingView = () => {
 
       <div className="manage-booking-view__list">
         {orderedBookings.map((booking) => {
-          const { id, searchDetails, selectedFlight, checkoutDetails, confirmedAt } =
-            booking;
+          const { id, searchDetails, checkoutDetails, confirmedAt } = booking;
 
+          const legs = legsFromBooking(booking);
+          const hasMultipleLegs = legs.length > 1;
           const confirmedAtLabel = formatConfirmedAt(confirmedAt);
-          const travelDateLabel = formatTravelDate(searchDetails?.departingDate);
           const isCancelling = cancellingId === id;
 
           return (
@@ -155,53 +181,75 @@ const ManageBookingView = () => {
                 <StatusBadge status="confirmed" />
               </div>
 
-              {travelDateLabel && (
-                <p className="manage-booking-view__travel-date">
-                  {travelDateLabel}
-                </p>
-              )}
+              {legs.map((leg, index) => {
+                const legDateLabel = formatTravelDate(
+                  leg.departingDate || searchDetails?.departingDate
+                );
+                const legLabel = leg.legType === "return" ? "Return" : "Outbound";
+                const dateLine = hasMultipleLegs
+                  ? [`Coupon ${index + 1}`, legLabel, legDateLabel]
+                      .filter(Boolean)
+                      .join(" · ")
+                  : legDateLabel;
 
-              <div className="manage-booking-view__route">
-                <div className="manage-booking-view__time-block">
-                  <span>Depart</span>
-                  <strong>{selectedFlight?.departTime}</strong>
-                  <p>{searchDetails?.departure}</p>
-                </div>
+                return (
+                  <Fragment key={leg.legType || index}>
+                    {dateLine && (
+                      <p className="manage-booking-view__travel-date">
+                        {dateLine}
+                      </p>
+                    )}
 
-                <div className="manage-booking-view__duration">
-                  <div className="manage-booking-view__line" />
-                </div>
+                    <div className="manage-booking-view__route">
+                      <div className="manage-booking-view__time-block">
+                        <span>Depart</span>
+                        <strong>{leg.departTime}</strong>
+                        <p>{leg.departure}</p>
+                      </div>
 
-                <div className="manage-booking-view__time-block manage-booking-view__time-block--right">
-                  <span>Arrive</span>
-                  <strong>{selectedFlight?.arriveTime}</strong>
-                  <p>{searchDetails?.destination}</p>
-                </div>
-              </div>
+                      <div className="manage-booking-view__duration">
+                        <div className="manage-booking-view__line" />
+                      </div>
 
-              <div className="manage-booking-view__meta">
-                <div className="manage-booking-view__flight-tag">
-                  <span className="manage-booking-view__emirates-mark" />
-                  <div>
-                    <strong>{selectedFlight?.flightNumber}</strong>
-                    <p>{selectedFlight?.aircraft}</p>
-                  </div>
-                </div>
+                      <div className="manage-booking-view__time-block manage-booking-view__time-block--right">
+                        <span>Arrive</span>
+                        <strong>{leg.arriveTime}</strong>
+                        <p>{leg.destination}</p>
+                      </div>
+                    </div>
 
-                <div className="manage-booking-view__badges">
-                  {searchDetails?.cabinClass && (
-                    <span className="manage-booking-view__badge">
-                      {searchDetails.cabinClass}
-                    </span>
-                  )}
+                    <div className="manage-booking-view__meta">
+                      <div className="manage-booking-view__flight-tag">
+                        <span className="manage-booking-view__emirates-mark" />
+                        <div>
+                          <strong>{leg.flightNumber}</strong>
+                          <p>{leg.aircraft}</p>
+                        </div>
+                      </div>
 
-                  {searchDetails?.ticketCategory && (
-                    <span className="manage-booking-view__badge">
-                      {searchDetails.ticketCategory}
-                    </span>
-                  )}
-                </div>
-              </div>
+                      <div className="manage-booking-view__badges">
+                        {searchDetails?.cabinClass && (
+                          <span className="manage-booking-view__badge">
+                            {searchDetails.cabinClass}
+                          </span>
+                        )}
+
+                        {searchDetails?.ticketCategory && (
+                          <span className="manage-booking-view__badge">
+                            {searchDetails.ticketCategory}
+                          </span>
+                        )}
+
+                        {leg.availabilityStatus && (
+                          <span className="manage-booking-view__badge">
+                            {leg.availabilityStatus}
+                          </span>
+                        )}
+                      </div>
+                    </div>
+                  </Fragment>
+                );
+              })}
 
               {confirmedAtLabel && (
                 <p className="manage-booking-view__confirmed-at">

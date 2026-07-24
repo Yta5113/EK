@@ -6,7 +6,13 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
-from backend.mock_data import mock_flight_options, mock_flights
+from backend.mock_data import mock_flights
+from backend.services.booking_service import normalize_flight_legs
+from backend.services.flight_service import (
+    get_availability_calendar,
+    get_flights_for_date,
+    search_airports,
+)
 from backend.services.staff_travel_service import (
     build_staff_travel_reply,
     search_staff_travel_chunks,
@@ -90,25 +96,53 @@ class ChatResponse(BaseModel):
 
 class FlightOption(BaseModel):
     flightNumber: str
+    departure: str
+    destination: str
+    departingDate: str
     departTime: str
     arriveTime: str
     duration: str
     aircraft: str
+    terminal: str
     availableSeats: int
-    capacity: dict[str, int]
-    seats: dict[str, Any]
+    availabilityStatus: str
+    probabilityLabel: str
+    actionLabel: str
+
+
+class AvailabilityDay(BaseModel):
+    date: str
+    departure: str
+    destination: str
+    status: str
+    availableSeats: int
+    probabilityLabel: str
+    flightNumbers: list[str]
+
+
+class AirportOption(BaseModel):
+    code: str
+    name: str
+    city: str
+    country: str
+    icao: str
+    latitude: float | None = None
+    longitude: float | None = None
+    timezone: str
 
 
 class BookingRequest(BaseModel):
     searchDetails: dict[str, Any]
-    selectedFlight: dict[str, Any]
     checkoutDetails: dict[str, Any]
+    flightLegs: list[dict[str, Any]] | None = None
+    # Legacy field, kept for backward compatibility with older clients.
+    selectedFlight: dict[str, Any] | None = None
 
 
 class BookingResponse(BaseModel):
     id: str
     searchDetails: dict[str, Any]
-    selectedFlight: dict[str, Any]
+    flightLegs: list[dict[str, Any]]
     checkoutDetails: dict[str, Any]
     confirmedAt: str
 
@@ -138,18 +172,42 @@ def get_flights(
     destination: str | None = None,
     date: str | None = None,
 ) -> list[dict[str, Any]]:
-    return mock_flight_options
+    if not departure or not destination or not date:
+        return []
+
+    return get_flights_for_date(departure, destination, date)
+
+
+@app.get("/availability-calendar", response_model=list[AvailabilityDay])
+def get_availability_calendar_endpoint(
+    departure: str | None = None,
+    destination: str | None = None,
+    month: str | None = None,
+) -> list[dict[str, Any]]:
+    if not departure or not destination:
+        return []
+
+    return get_availability_calendar(departure, destination, month)
+
+
+@app.get("/airports/search", response_model=list[AirportOption])
+def search_airports_endpoint(
+    query: str | None = None, limit: int = 8
+) -> list[dict[str, Any]]:
+    return search_airports(query or "", limit=limit)
 
 
 @app.post("/bookings", response_model=BookingResponse)
 def create_booking(request: BookingRequest) -> dict[str, Any]:
     global _booking_counter
 
+    flight_legs = normalize_flight_legs(request.flightLegs, request.selectedFlight)
+
     _booking_counter += 1
     booking = {
         "id": f"BK-{_booking_counter:04d}",
         "searchDetails": request.searchDetails,
-        "selectedFlight": request.selectedFlight,
+        "flightLegs": flight_legs,
         "checkoutDetails": request.checkoutDetails,
         "confirmedAt": datetime.now(timezone.utc).isoformat(),
     }

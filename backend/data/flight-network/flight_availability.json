@@ -1,0 +1,2550 @@
+[
+  {
+    "date": "2026-06-20",
+    "flightNumber": "EK205",
+    "status": "confirmed",
+    "availableSeats": 9,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-06-20",
+    "flightNumber": "EK207",
+    "status": "waitlist",
+    "availableSeats": 3,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-06-20",
+    "flightNumber": "EK206",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-06-20",
+    "flightNumber": "EK208",
+    "status": "confirmed",
+    "availableSeats": 9,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-06-21",
+    "flightNumber": "EK203",
+    "status": "confirmed",
+    "availableSeats": 4,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-06-21",
+    "flightNumber": "EK207",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-06-21",
+    "flightNumber": "EK204",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-06-21",
+    "flightNumber": "EK208",
+    "status": "waitlist",
+    "availableSeats": 1,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-06-22",
+    "flightNumber": "EK203",
+    "status": "waitlist",
+    "availableSeats": 2,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-06-22",
+    "flightNumber": "EK207",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-06-22",
+    "flightNumber": "EK204",
+    "status": "confirmed",
+    "availableSeats": 6,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-06-22",
+    "flightNumber": "EK208",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-06-23",
+    "flightNumber": "EK205",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-06-23",
+    "flightNumber": "EK207",
+    "status": "confirmed",
+    "availableSeats": 9,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-06-23",
+    "flightNumber": "EK206",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-06-23",
+    "flightNumber": "EK208",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-06-24",
+    "flightNumber": "EK203",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-06-24",
+    "flightNumber": "EK207",
+    "status": "waitlist",
+    "availableSeats": 1,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-06-24",
+    "flightNumber": "EK204",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-06-24",
+    "flightNumber": "EK208",
+    "status": "confirmed",
+    "availableSeats": 4,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-06-25",
+    "flightNumber": "EK205",
+    "status": "waitlist",
+    "availableSeats": 2,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-06-25",
+    "flightNumber": "EK207",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-06-25",
+    "flightNumber": "EK206",
+    "status": "confirmed",
+    "availableSeats": 6,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-06-25",
+    "flightNumber": "EK208",
+    "status": "waitlist",
+    "availableSeats": 2,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-06-26",
+    "flightNumber": "EK203",
+    "status": "waitlist",
+    "availableSeats": 3,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-06-26",
+    "flightNumber": "EK207",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-06-26",
+    "flightNumber": "EK204",
+    "status": "confirmed",
+    "availableSeats": 9,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-06-26",
+    "flightNumber": "EK208",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-06-27",
+    "flightNumber": "EK205",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-06-27",
+    "flightNumber": "EK207",
+    "status": "confirmed",
+    "availableSeats": 4,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-06-27",
+    "flightNumber": "EK206",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-06-27",
+    "flightNumber": "EK208",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-06-28",
+    "flightNumber": "EK203",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-06-28",
+    "flightNumber": "EK207",
+    "status": "waitlist",
+    "availableSeats": 2,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-06-28",
+    "flightNumber": "EK204",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-06-28",
+    "flightNumber": "EK208",
+    "status": "confirmed",
+    "availableSeats": 6,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-06-29",
+    "flightNumber": "EK203",
+    "status": "confirmed",
+    "availableSeats": 9,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-06-29",
+    "flightNumber": "EK207",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-06-29",
+    "flightNumber": "EK204",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-06-29",
+    "flightNumber": "EK208",
+    "status": "waitlist",
+    "availableSeats": 3,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-06-30",
+    "flightNumber": "EK205",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-06-30",
+    "flightNumber": "EK207",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-06-30",
+    "flightNumber": "EK206",
+    "status": "waitlist",
+    "availableSeats": 1,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-06-30",
+    "flightNumber": "EK208",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-07-01",
+    "flightNumber": "EK203",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-07-01",
+    "flightNumber": "EK207",
+    "status": "confirmed",
+    "availableSeats": 6,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-07-01",
+    "flightNumber": "EK204",
+    "status": "waitlist",
+    "availableSeats": 2,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-07-01",
+    "flightNumber": "EK208",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-07-02",
+    "flightNumber": "EK205",
+    "status": "confirmed",
+    "availableSeats": 9,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-07-02",
+    "flightNumber": "EK207",
+    "status": "waitlist",
+    "availableSeats": 3,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-07-02",
+    "flightNumber": "EK206",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-07-02",
+    "flightNumber": "EK208",
+    "status": "confirmed",
+    "availableSeats": 9,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-07-03",
+    "flightNumber": "EK203",
+    "status": "confirmed",
+    "availableSeats": 4,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-07-03",
+    "flightNumber": "EK207",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-07-03",
+    "flightNumber": "EK204",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-07-03",
+    "flightNumber": "EK208",
+    "status": "waitlist",
+    "availableSeats": 1,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-07-04",
+    "flightNumber": "EK205",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-07-04",
+    "flightNumber": "EK207",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-07-04",
+    "flightNumber": "EK206",
+    "status": "waitlist",
+    "availableSeats": 2,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-07-04",
+    "flightNumber": "EK208",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-07-05",
+    "flightNumber": "EK203",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-07-05",
+    "flightNumber": "EK207",
+    "status": "confirmed",
+    "availableSeats": 9,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-07-05",
+    "flightNumber": "EK204",
+    "status": "waitlist",
+    "availableSeats": 3,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-07-05",
+    "flightNumber": "EK208",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-07-06",
+    "flightNumber": "EK203",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-07-06",
+    "flightNumber": "EK207",
+    "status": "waitlist",
+    "availableSeats": 1,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-07-06",
+    "flightNumber": "EK204",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-07-06",
+    "flightNumber": "EK208",
+    "status": "confirmed",
+    "availableSeats": 4,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-07-07",
+    "flightNumber": "EK205",
+    "status": "waitlist",
+    "availableSeats": 2,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-07-07",
+    "flightNumber": "EK207",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-07-07",
+    "flightNumber": "EK206",
+    "status": "confirmed",
+    "availableSeats": 6,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-07-07",
+    "flightNumber": "EK208",
+    "status": "waitlist",
+    "availableSeats": 2,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-07-08",
+    "flightNumber": "EK203",
+    "status": "waitlist",
+    "availableSeats": 3,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-07-08",
+    "flightNumber": "EK207",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-07-08",
+    "flightNumber": "EK204",
+    "status": "confirmed",
+    "availableSeats": 9,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-07-08",
+    "flightNumber": "EK208",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-07-09",
+    "flightNumber": "EK205",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-07-09",
+    "flightNumber": "EK207",
+    "status": "confirmed",
+    "availableSeats": 4,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-07-09",
+    "flightNumber": "EK206",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-07-09",
+    "flightNumber": "EK208",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-07-10",
+    "flightNumber": "EK203",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-07-10",
+    "flightNumber": "EK207",
+    "status": "waitlist",
+    "availableSeats": 2,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-07-10",
+    "flightNumber": "EK204",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-07-10",
+    "flightNumber": "EK208",
+    "status": "confirmed",
+    "availableSeats": 6,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-07-11",
+    "flightNumber": "EK205",
+    "status": "waitlist",
+    "availableSeats": 3,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-07-11",
+    "flightNumber": "EK207",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-07-11",
+    "flightNumber": "EK206",
+    "status": "confirmed",
+    "availableSeats": 9,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-07-11",
+    "flightNumber": "EK208",
+    "status": "waitlist",
+    "availableSeats": 3,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-07-12",
+    "flightNumber": "EK203",
+    "status": "waitlist",
+    "availableSeats": 1,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-07-12",
+    "flightNumber": "EK207",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-07-12",
+    "flightNumber": "EK204",
+    "status": "confirmed",
+    "availableSeats": 4,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-07-12",
+    "flightNumber": "EK208",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-07-13",
+    "flightNumber": "EK203",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-07-13",
+    "flightNumber": "EK207",
+    "status": "confirmed",
+    "availableSeats": 6,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-07-13",
+    "flightNumber": "EK204",
+    "status": "waitlist",
+    "availableSeats": 2,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-07-13",
+    "flightNumber": "EK208",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-07-14",
+    "flightNumber": "EK205",
+    "status": "confirmed",
+    "availableSeats": 9,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-07-14",
+    "flightNumber": "EK207",
+    "status": "waitlist",
+    "availableSeats": 3,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-07-14",
+    "flightNumber": "EK206",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-07-14",
+    "flightNumber": "EK208",
+    "status": "confirmed",
+    "availableSeats": 9,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-07-15",
+    "flightNumber": "EK203",
+    "status": "confirmed",
+    "availableSeats": 4,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-07-15",
+    "flightNumber": "EK207",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-07-15",
+    "flightNumber": "EK204",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-07-15",
+    "flightNumber": "EK208",
+    "status": "waitlist",
+    "availableSeats": 1,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-07-16",
+    "flightNumber": "EK205",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-07-16",
+    "flightNumber": "EK207",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-07-16",
+    "flightNumber": "EK206",
+    "status": "waitlist",
+    "availableSeats": 2,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-07-16",
+    "flightNumber": "EK208",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-07-17",
+    "flightNumber": "EK203",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-07-17",
+    "flightNumber": "EK207",
+    "status": "confirmed",
+    "availableSeats": 9,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-07-17",
+    "flightNumber": "EK204",
+    "status": "waitlist",
+    "availableSeats": 3,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-07-17",
+    "flightNumber": "EK208",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-07-18",
+    "flightNumber": "EK205",
+    "status": "confirmed",
+    "availableSeats": 4,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-07-18",
+    "flightNumber": "EK207",
+    "status": "waitlist",
+    "availableSeats": 1,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-07-18",
+    "flightNumber": "EK206",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-07-18",
+    "flightNumber": "EK208",
+    "status": "confirmed",
+    "availableSeats": 4,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-07-19",
+    "flightNumber": "EK203",
+    "status": "confirmed",
+    "availableSeats": 6,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-07-19",
+    "flightNumber": "EK207",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-07-19",
+    "flightNumber": "EK204",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-07-19",
+    "flightNumber": "EK208",
+    "status": "waitlist",
+    "availableSeats": 2,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-07-20",
+    "flightNumber": "EK203",
+    "status": "waitlist",
+    "availableSeats": 3,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-07-20",
+    "flightNumber": "EK207",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-07-20",
+    "flightNumber": "EK204",
+    "status": "confirmed",
+    "availableSeats": 9,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-07-20",
+    "flightNumber": "EK208",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-07-21",
+    "flightNumber": "EK205",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-07-21",
+    "flightNumber": "EK207",
+    "status": "confirmed",
+    "availableSeats": 4,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-07-21",
+    "flightNumber": "EK206",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-07-21",
+    "flightNumber": "EK208",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-07-22",
+    "flightNumber": "EK203",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-07-22",
+    "flightNumber": "EK207",
+    "status": "waitlist",
+    "availableSeats": 2,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-07-22",
+    "flightNumber": "EK204",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-07-22",
+    "flightNumber": "EK208",
+    "status": "confirmed",
+    "availableSeats": 6,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-07-23",
+    "flightNumber": "EK205",
+    "status": "waitlist",
+    "availableSeats": 3,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-07-23",
+    "flightNumber": "EK207",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-07-23",
+    "flightNumber": "EK206",
+    "status": "confirmed",
+    "availableSeats": 9,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-07-23",
+    "flightNumber": "EK208",
+    "status": "waitlist",
+    "availableSeats": 3,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-07-24",
+    "flightNumber": "EK203",
+    "status": "waitlist",
+    "availableSeats": 1,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-07-24",
+    "flightNumber": "EK207",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-07-24",
+    "flightNumber": "EK204",
+    "status": "confirmed",
+    "availableSeats": 4,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-07-24",
+    "flightNumber": "EK208",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-07-25",
+    "flightNumber": "EK205",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-07-25",
+    "flightNumber": "EK207",
+    "status": "confirmed",
+    "availableSeats": 6,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-07-25",
+    "flightNumber": "EK206",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-07-25",
+    "flightNumber": "EK208",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-07-26",
+    "flightNumber": "EK203",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-07-26",
+    "flightNumber": "EK207",
+    "status": "waitlist",
+    "availableSeats": 3,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-07-26",
+    "flightNumber": "EK204",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-07-26",
+    "flightNumber": "EK208",
+    "status": "confirmed",
+    "availableSeats": 9,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-07-27",
+    "flightNumber": "EK203",
+    "status": "confirmed",
+    "availableSeats": 4,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-07-27",
+    "flightNumber": "EK207",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-07-27",
+    "flightNumber": "EK204",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-07-27",
+    "flightNumber": "EK208",
+    "status": "waitlist",
+    "availableSeats": 1,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-07-28",
+    "flightNumber": "EK205",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-07-28",
+    "flightNumber": "EK207",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-07-28",
+    "flightNumber": "EK206",
+    "status": "waitlist",
+    "availableSeats": 2,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-07-28",
+    "flightNumber": "EK208",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-07-29",
+    "flightNumber": "EK203",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-07-29",
+    "flightNumber": "EK207",
+    "status": "confirmed",
+    "availableSeats": 9,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-07-29",
+    "flightNumber": "EK204",
+    "status": "waitlist",
+    "availableSeats": 3,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-07-29",
+    "flightNumber": "EK208",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-07-30",
+    "flightNumber": "EK205",
+    "status": "confirmed",
+    "availableSeats": 4,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-07-30",
+    "flightNumber": "EK207",
+    "status": "waitlist",
+    "availableSeats": 1,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-07-30",
+    "flightNumber": "EK206",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-07-30",
+    "flightNumber": "EK208",
+    "status": "confirmed",
+    "availableSeats": 4,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-07-31",
+    "flightNumber": "EK203",
+    "status": "confirmed",
+    "availableSeats": 6,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-07-31",
+    "flightNumber": "EK207",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-07-31",
+    "flightNumber": "EK204",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-07-31",
+    "flightNumber": "EK208",
+    "status": "waitlist",
+    "availableSeats": 2,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-08-01",
+    "flightNumber": "EK205",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-08-01",
+    "flightNumber": "EK207",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-08-01",
+    "flightNumber": "EK206",
+    "status": "waitlist",
+    "availableSeats": 3,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-08-01",
+    "flightNumber": "EK208",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-08-02",
+    "flightNumber": "EK203",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-08-02",
+    "flightNumber": "EK207",
+    "status": "confirmed",
+    "availableSeats": 4,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-08-02",
+    "flightNumber": "EK204",
+    "status": "waitlist",
+    "availableSeats": 1,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-08-02",
+    "flightNumber": "EK208",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-08-03",
+    "flightNumber": "EK203",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-08-03",
+    "flightNumber": "EK207",
+    "status": "waitlist",
+    "availableSeats": 2,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-08-03",
+    "flightNumber": "EK204",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-08-03",
+    "flightNumber": "EK208",
+    "status": "confirmed",
+    "availableSeats": 6,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-08-04",
+    "flightNumber": "EK205",
+    "status": "waitlist",
+    "availableSeats": 3,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-08-04",
+    "flightNumber": "EK207",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-08-04",
+    "flightNumber": "EK206",
+    "status": "confirmed",
+    "availableSeats": 9,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-08-04",
+    "flightNumber": "EK208",
+    "status": "waitlist",
+    "availableSeats": 3,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-08-05",
+    "flightNumber": "EK203",
+    "status": "waitlist",
+    "availableSeats": 1,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-08-05",
+    "flightNumber": "EK207",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-08-05",
+    "flightNumber": "EK204",
+    "status": "confirmed",
+    "availableSeats": 4,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-08-05",
+    "flightNumber": "EK208",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-08-06",
+    "flightNumber": "EK205",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-08-06",
+    "flightNumber": "EK207",
+    "status": "confirmed",
+    "availableSeats": 6,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-08-06",
+    "flightNumber": "EK206",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-08-06",
+    "flightNumber": "EK208",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-08-07",
+    "flightNumber": "EK203",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-08-07",
+    "flightNumber": "EK207",
+    "status": "waitlist",
+    "availableSeats": 3,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-08-07",
+    "flightNumber": "EK204",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-08-07",
+    "flightNumber": "EK208",
+    "status": "confirmed",
+    "availableSeats": 9,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-08-08",
+    "flightNumber": "EK205",
+    "status": "waitlist",
+    "availableSeats": 1,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-08-08",
+    "flightNumber": "EK207",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-08-08",
+    "flightNumber": "EK206",
+    "status": "confirmed",
+    "availableSeats": 4,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-08-08",
+    "flightNumber": "EK208",
+    "status": "waitlist",
+    "availableSeats": 1,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-08-09",
+    "flightNumber": "EK203",
+    "status": "waitlist",
+    "availableSeats": 2,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-08-09",
+    "flightNumber": "EK207",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-08-09",
+    "flightNumber": "EK204",
+    "status": "confirmed",
+    "availableSeats": 6,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-08-09",
+    "flightNumber": "EK208",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-08-10",
+    "flightNumber": "EK203",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-08-10",
+    "flightNumber": "EK207",
+    "status": "confirmed",
+    "availableSeats": 9,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-08-10",
+    "flightNumber": "EK204",
+    "status": "waitlist",
+    "availableSeats": 3,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-08-10",
+    "flightNumber": "EK208",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-08-11",
+    "flightNumber": "EK205",
+    "status": "confirmed",
+    "availableSeats": 4,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-08-11",
+    "flightNumber": "EK207",
+    "status": "waitlist",
+    "availableSeats": 1,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-08-11",
+    "flightNumber": "EK206",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-08-11",
+    "flightNumber": "EK208",
+    "status": "confirmed",
+    "availableSeats": 4,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-08-12",
+    "flightNumber": "EK203",
+    "status": "confirmed",
+    "availableSeats": 6,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-08-12",
+    "flightNumber": "EK207",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-08-12",
+    "flightNumber": "EK204",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-08-12",
+    "flightNumber": "EK208",
+    "status": "waitlist",
+    "availableSeats": 2,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-08-13",
+    "flightNumber": "EK205",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-08-13",
+    "flightNumber": "EK207",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-08-13",
+    "flightNumber": "EK206",
+    "status": "waitlist",
+    "availableSeats": 3,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-08-13",
+    "flightNumber": "EK208",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-08-14",
+    "flightNumber": "EK203",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-08-14",
+    "flightNumber": "EK207",
+    "status": "confirmed",
+    "availableSeats": 4,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-08-14",
+    "flightNumber": "EK204",
+    "status": "waitlist",
+    "availableSeats": 1,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-08-14",
+    "flightNumber": "EK208",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-08-15",
+    "flightNumber": "EK205",
+    "status": "confirmed",
+    "availableSeats": 6,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-08-15",
+    "flightNumber": "EK207",
+    "status": "waitlist",
+    "availableSeats": 2,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-08-15",
+    "flightNumber": "EK206",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-08-15",
+    "flightNumber": "EK208",
+    "status": "confirmed",
+    "availableSeats": 6,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-08-16",
+    "flightNumber": "EK203",
+    "status": "confirmed",
+    "availableSeats": 9,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-08-16",
+    "flightNumber": "EK207",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-08-16",
+    "flightNumber": "EK204",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-08-16",
+    "flightNumber": "EK208",
+    "status": "waitlist",
+    "availableSeats": 3,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-08-17",
+    "flightNumber": "EK203",
+    "status": "waitlist",
+    "availableSeats": 1,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-08-17",
+    "flightNumber": "EK207",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-08-17",
+    "flightNumber": "EK204",
+    "status": "confirmed",
+    "availableSeats": 4,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-08-17",
+    "flightNumber": "EK208",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-08-18",
+    "flightNumber": "EK205",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-08-18",
+    "flightNumber": "EK207",
+    "status": "confirmed",
+    "availableSeats": 6,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-08-18",
+    "flightNumber": "EK206",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-08-18",
+    "flightNumber": "EK208",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-08-19",
+    "flightNumber": "EK203",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-08-19",
+    "flightNumber": "EK207",
+    "status": "waitlist",
+    "availableSeats": 3,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-08-19",
+    "flightNumber": "EK204",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-08-19",
+    "flightNumber": "EK208",
+    "status": "confirmed",
+    "availableSeats": 9,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-08-20",
+    "flightNumber": "EK205",
+    "status": "waitlist",
+    "availableSeats": 1,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-08-20",
+    "flightNumber": "EK207",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-08-20",
+    "flightNumber": "EK206",
+    "status": "confirmed",
+    "availableSeats": 4,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-08-20",
+    "flightNumber": "EK208",
+    "status": "waitlist",
+    "availableSeats": 1,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-08-21",
+    "flightNumber": "EK203",
+    "status": "waitlist",
+    "availableSeats": 2,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-08-21",
+    "flightNumber": "EK207",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-08-21",
+    "flightNumber": "EK204",
+    "status": "confirmed",
+    "availableSeats": 6,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-08-21",
+    "flightNumber": "EK208",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-08-22",
+    "flightNumber": "EK205",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-08-22",
+    "flightNumber": "EK207",
+    "status": "confirmed",
+    "availableSeats": 9,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-08-22",
+    "flightNumber": "EK206",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-08-22",
+    "flightNumber": "EK208",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-08-23",
+    "flightNumber": "EK203",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-08-23",
+    "flightNumber": "EK207",
+    "status": "waitlist",
+    "availableSeats": 1,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-08-23",
+    "flightNumber": "EK204",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-08-23",
+    "flightNumber": "EK208",
+    "status": "confirmed",
+    "availableSeats": 4,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-08-24",
+    "flightNumber": "EK203",
+    "status": "confirmed",
+    "availableSeats": 6,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-08-24",
+    "flightNumber": "EK207",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-08-24",
+    "flightNumber": "EK204",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-08-24",
+    "flightNumber": "EK208",
+    "status": "waitlist",
+    "availableSeats": 2,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-08-25",
+    "flightNumber": "EK205",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-08-25",
+    "flightNumber": "EK207",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-08-25",
+    "flightNumber": "EK206",
+    "status": "waitlist",
+    "availableSeats": 3,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-08-25",
+    "flightNumber": "EK208",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-08-26",
+    "flightNumber": "EK203",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-08-26",
+    "flightNumber": "EK207",
+    "status": "confirmed",
+    "availableSeats": 4,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-08-26",
+    "flightNumber": "EK204",
+    "status": "waitlist",
+    "availableSeats": 1,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-08-26",
+    "flightNumber": "EK208",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-08-27",
+    "flightNumber": "EK205",
+    "status": "confirmed",
+    "availableSeats": 6,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-08-27",
+    "flightNumber": "EK207",
+    "status": "waitlist",
+    "availableSeats": 2,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-08-27",
+    "flightNumber": "EK206",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-08-27",
+    "flightNumber": "EK208",
+    "status": "confirmed",
+    "availableSeats": 6,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-08-28",
+    "flightNumber": "EK203",
+    "status": "confirmed",
+    "availableSeats": 9,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-08-28",
+    "flightNumber": "EK207",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-08-28",
+    "flightNumber": "EK204",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-08-28",
+    "flightNumber": "EK208",
+    "status": "waitlist",
+    "availableSeats": 3,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-08-29",
+    "flightNumber": "EK205",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-08-29",
+    "flightNumber": "EK207",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-08-29",
+    "flightNumber": "EK206",
+    "status": "waitlist",
+    "availableSeats": 1,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-08-29",
+    "flightNumber": "EK208",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-08-30",
+    "flightNumber": "EK203",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-08-30",
+    "flightNumber": "EK207",
+    "status": "confirmed",
+    "availableSeats": 6,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-08-30",
+    "flightNumber": "EK204",
+    "status": "waitlist",
+    "availableSeats": 2,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-08-30",
+    "flightNumber": "EK208",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-08-31",
+    "flightNumber": "EK203",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-08-31",
+    "flightNumber": "EK207",
+    "status": "waitlist",
+    "availableSeats": 3,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-08-31",
+    "flightNumber": "EK204",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-08-31",
+    "flightNumber": "EK208",
+    "status": "confirmed",
+    "availableSeats": 9,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-09-01",
+    "flightNumber": "EK205",
+    "status": "waitlist",
+    "availableSeats": 1,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-09-01",
+    "flightNumber": "EK207",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-09-01",
+    "flightNumber": "EK206",
+    "status": "confirmed",
+    "availableSeats": 4,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-09-01",
+    "flightNumber": "EK208",
+    "status": "waitlist",
+    "availableSeats": 1,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-09-02",
+    "flightNumber": "EK203",
+    "status": "waitlist",
+    "availableSeats": 2,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-09-02",
+    "flightNumber": "EK207",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-09-02",
+    "flightNumber": "EK204",
+    "status": "confirmed",
+    "availableSeats": 6,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-09-02",
+    "flightNumber": "EK208",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-09-03",
+    "flightNumber": "EK205",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-09-03",
+    "flightNumber": "EK207",
+    "status": "confirmed",
+    "availableSeats": 9,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-09-03",
+    "flightNumber": "EK206",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-09-03",
+    "flightNumber": "EK208",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-09-04",
+    "flightNumber": "EK203",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-09-04",
+    "flightNumber": "EK207",
+    "status": "waitlist",
+    "availableSeats": 1,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-09-04",
+    "flightNumber": "EK204",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-09-04",
+    "flightNumber": "EK208",
+    "status": "confirmed",
+    "availableSeats": 4,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-09-05",
+    "flightNumber": "EK205",
+    "status": "waitlist",
+    "availableSeats": 2,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-09-05",
+    "flightNumber": "EK207",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-09-05",
+    "flightNumber": "EK206",
+    "status": "confirmed",
+    "availableSeats": 6,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-09-05",
+    "flightNumber": "EK208",
+    "status": "waitlist",
+    "availableSeats": 2,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-09-06",
+    "flightNumber": "EK203",
+    "status": "waitlist",
+    "availableSeats": 3,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-09-06",
+    "flightNumber": "EK207",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-09-06",
+    "flightNumber": "EK204",
+    "status": "confirmed",
+    "availableSeats": 9,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-09-06",
+    "flightNumber": "EK208",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-09-07",
+    "flightNumber": "EK203",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-09-07",
+    "flightNumber": "EK207",
+    "status": "confirmed",
+    "availableSeats": 4,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-09-07",
+    "flightNumber": "EK204",
+    "status": "waitlist",
+    "availableSeats": 1,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-09-07",
+    "flightNumber": "EK208",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-09-08",
+    "flightNumber": "EK205",
+    "status": "confirmed",
+    "availableSeats": 6,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-09-08",
+    "flightNumber": "EK207",
+    "status": "waitlist",
+    "availableSeats": 2,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-09-08",
+    "flightNumber": "EK206",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-09-08",
+    "flightNumber": "EK208",
+    "status": "confirmed",
+    "availableSeats": 6,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-09-09",
+    "flightNumber": "EK203",
+    "status": "confirmed",
+    "availableSeats": 9,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-09-09",
+    "flightNumber": "EK207",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-09-09",
+    "flightNumber": "EK204",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-09-09",
+    "flightNumber": "EK208",
+    "status": "waitlist",
+    "availableSeats": 3,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-09-10",
+    "flightNumber": "EK205",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-09-10",
+    "flightNumber": "EK207",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-09-10",
+    "flightNumber": "EK206",
+    "status": "waitlist",
+    "availableSeats": 1,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-09-10",
+    "flightNumber": "EK208",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-09-11",
+    "flightNumber": "EK203",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-09-11",
+    "flightNumber": "EK207",
+    "status": "confirmed",
+    "availableSeats": 6,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-09-11",
+    "flightNumber": "EK204",
+    "status": "waitlist",
+    "availableSeats": 2,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-09-11",
+    "flightNumber": "EK208",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-09-12",
+    "flightNumber": "EK205",
+    "status": "confirmed",
+    "availableSeats": 9,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-09-12",
+    "flightNumber": "EK207",
+    "status": "waitlist",
+    "availableSeats": 3,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-09-12",
+    "flightNumber": "EK206",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-09-12",
+    "flightNumber": "EK208",
+    "status": "confirmed",
+    "availableSeats": 9,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-09-13",
+    "flightNumber": "EK203",
+    "status": "confirmed",
+    "availableSeats": 4,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-09-13",
+    "flightNumber": "EK207",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-09-13",
+    "flightNumber": "EK204",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-09-13",
+    "flightNumber": "EK208",
+    "status": "waitlist",
+    "availableSeats": 1,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-09-14",
+    "flightNumber": "EK203",
+    "status": "waitlist",
+    "availableSeats": 2,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-09-14",
+    "flightNumber": "EK207",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-09-14",
+    "flightNumber": "EK204",
+    "status": "confirmed",
+    "availableSeats": 6,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-09-14",
+    "flightNumber": "EK208",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-09-15",
+    "flightNumber": "EK205",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-09-15",
+    "flightNumber": "EK207",
+    "status": "confirmed",
+    "availableSeats": 9,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-09-15",
+    "flightNumber": "EK206",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-09-15",
+    "flightNumber": "EK208",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-09-16",
+    "flightNumber": "EK203",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-09-16",
+    "flightNumber": "EK207",
+    "status": "waitlist",
+    "availableSeats": 1,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-09-16",
+    "flightNumber": "EK204",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-09-16",
+    "flightNumber": "EK208",
+    "status": "confirmed",
+    "availableSeats": 4,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-09-17",
+    "flightNumber": "EK205",
+    "status": "waitlist",
+    "availableSeats": 2,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-09-17",
+    "flightNumber": "EK207",
+    "status": "lowProbability",
+    "availableSeats": 0,
+    "probabilityLabel": "Low Probability"
+  },
+  {
+    "date": "2026-09-17",
+    "flightNumber": "EK206",
+    "status": "confirmed",
+    "availableSeats": 6,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-09-17",
+    "flightNumber": "EK208",
+    "status": "waitlist",
+    "availableSeats": 2,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-09-18",
+    "flightNumber": "EK203",
+    "status": "waitlist",
+    "availableSeats": 3,
+    "probabilityLabel": "Waitlist"
+  },
+  {
+    "date": "2026-09-18",
+    "flightNumber": "EK207",
+    "status": "unavailable",
+    "availableSeats": 0,
+    "probabilityLabel": "Unavailable"
+  },
+  {
+    "date": "2026-09-18",
+    "flightNumber": "EK204",
+    "status": "confirmed",
+    "availableSeats": 9,
+    "probabilityLabel": "Confirmed"
+  },
+  {
+    "date": "2026-09-18",
+    "flightNumber": "EK208",
+    "status": "lowProbability",
+    "availableSeats": 1,
+    "probabilityLabel": "Low Probability"
+  }
+]

@@ -1,0 +1,84 @@
+[
+  {
+    "flightNumber": "EK203",
+    "origin": "DXB",
+    "destination": "JFK",
+    "daysOfWeek": ["Monday", "Wednesday", "Friday", "Sunday"],
+    "departTime": "02:50",
+    "arriveTime": "08:50",
+    "duration": "14 hours 00 minutes",
+    "aircraft": "Airbus A380",
+    "terminal": "Terminal 3"
+  },
+  {
+    "flightNumber": "EK205",
+    "origin": "DXB",
+    "destination": "JFK",
+    "daysOfWeek": ["Tuesday", "Thursday", "Saturday"],
+    "departTime": "09:45",
+    "arriveTime": "15:20",
+    "duration": "14 hours 35 minutes",
+    "aircraft": "Boeing 777-300ER",
+    "terminal": "Terminal 3"
+  },
+  {
+    "flightNumber": "EK207",
+    "origin": "DXB",
+    "destination": "JFK",
+    "daysOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departTime": "14:30",
+    "arriveTime": "20:10",
+    "duration": "14 hours 40 minutes",
+    "aircraft": "Airbus A380",
+    "terminal": "Terminal 3"
+  },
+  {
+    "flightNumber": "EK204",
+    "origin": "JFK",
+    "destination": "DXB",
+    "daysOfWeek": ["Monday", "Wednesday", "Friday", "Sunday"],
+    "departTime": "22:30",
+    "arriveTime": "19:00",
+    "duration": "12 hours 30 minutes",
+    "aircraft": "Airbus A380",
+    "terminal": "Terminal 4"
+  },
+  {
+    "flightNumber": "EK206",
+    "origin": "JFK",
+    "destination": "DXB",
+    "daysOfWeek": ["Tuesday", "Thursday", "Saturday"],
+    "departTime": "23:15",
+    "arriveTime": "19:50",
+    "duration": "12 hours 35 minutes",
+    "aircraft": "Boeing 777-300ER",
+    "terminal": "Terminal 4"
+  },
+  {
+    "flightNumber": "EK208",
+    "origin": "JFK",
+    "destination": "DXB",
+    "daysOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "departTime": "01:20",
+    "arriveTime": "21:55",
+    "duration": "12 hours 35 minutes",
+    "aircraft": "Airbus A380",
+    "terminal": "Terminal 4"
+  }
+]

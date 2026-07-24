@@ -1,7 +1,7 @@
 export const TREKBOT_TEXT = {
   initialMessage:
     "Hello, I am TrekBot. Ask me about existing TREKS trip, flight, or staff travel information.",
-  launcherLabel: "Ask TrekBot",
+  launcherLabel: "Ask TreksBot",
   eyebrow: "TREKS ASSISTANT",
   title: "TrekBot",
   closeLabel: "Close TrekBot",
@@ -26,6 +26,9 @@ export const FLIGHT_OPTIONS_TEXT = {
   emptyTitle: "No search selected",
   emptyDescription: "Plan a trip first to compare available flight options.",
   changeSearchLabel: "Change search",
+  noResultsTitle: "No flights found",
+  noResultsDescription:
+    "No flights found for this date. Try another available date from the calendar.",
 };
 
 export const CHECKOUT_TEXT = {

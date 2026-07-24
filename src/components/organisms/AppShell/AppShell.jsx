@@ -17,8 +17,11 @@ import {
 } from "@store/slices/appSlice";
 import {
   selectSearchDetails,
+  selectCurrentSelectionLeg,
   setSearchDetails,
-  setSelectedFlight,
+  addFlightLeg,
+  setCurrentSelectionLeg,
+  resetFlightSelection,
   setFlightOptions,
   setTripLoading,
   setTripError,
@@ -38,6 +41,7 @@ const AppShell = () => {
   const activeView = useSelector(selectActiveView);
   const theme = useSelector(selectTheme);
   const searchDetails = useSelector(selectSearchDetails);
+  const currentSelectionLeg = useSelector(selectCurrentSelectionLeg);
 
   const isSearchActive =
     activeView === "plan" || activeView === "options" || activeView === "checkout";
@@ -50,10 +54,7 @@ const AppShell = () => {
   localStorage.setItem("treks-theme", theme);
   } , [theme]);
 
-  const handleSearchFlights = async (details) => {
-    dispatch(setSearchDetails(details));
-    dispatch(setActiveView("options"));
-
+  const runFlightSearch = async (details) => {
     dispatch(setTripLoading(true));
     dispatch(setTripError(null));
 
@@ -68,13 +69,57 @@ const AppShell = () => {
     }
   };
 
+  const handleSearchFlights = async (details) => {
+    dispatch(setSearchDetails(details));
+    dispatch(resetFlightSelection());
+    dispatch(setActiveView("options"));
+
+    await runFlightSearch(details);
+  };
+
   const handleChangeSearch = () => {
     dispatch(setActiveView("plan"));
   };
 
-  const handleSelectFlight = (flight) => {
-    dispatch(setSelectedFlight(flight));
-    dispatch(setActiveView("checkout"));
+  const buildFlightLeg = (flight, legType, details) => ({
+    legType,
+    flightNumber: flight.flightNumber,
+    departure: flight.departure || details?.departure,
+    destination: flight.destination || details?.destination,
+    departingDate: flight.departingDate || details?.departingDate,
+    departTime: flight.departTime,
+    arriveTime: flight.arriveTime,
+    duration: flight.duration,
+    aircraft: flight.aircraft,
+    terminal: flight.terminal,
+    availableSeats: flight.availableSeats,
+    availabilityStatus: flight.availabilityStatus,
+    probabilityLabel: flight.probabilityLabel,
+  });
+
+  const handleSelectFlight = async (flight) => {
+    const isReturnTrip =
+      searchDetails?.tripType === "Return" && Boolean(searchDetails?.returningDate);
+
+    if (!isReturnTrip || currentSelectionLeg === "return") {
+      const legType = isReturnTrip ? "return" : "outbound";
+      dispatch(addFlightLeg(buildFlightLeg(flight, legType, searchDetails)));
+      dispatch(setActiveView("checkout"));
+      return;
+    }
+
+    dispatch(addFlightLeg(buildFlightLeg(flight, "outbound", searchDetails)));
+    dispatch(setCurrentSelectionLeg("return"));
+
+    const returnSearchDetails = {
+      ...searchDetails,
+      departure: searchDetails.destination,
+      destination: searchDetails.departure,
+      departingDate: searchDetails.returningDate,
+    };
+
+    dispatch(setSearchDetails(returnSearchDetails));
+    await runFlightSearch(returnSearchDetails);
   };
 
   const handleToggleTheme = () => {

@@ -5,20 +5,22 @@ import {
   PLAN_TRIP_TEXT,
   TRIP_TYPES,
 } from "@config/resourceMap";
-import { searchEmiratesAirports } from "@services/airportService";
+import { searchAirports } from "@services/airportService";
+import { addDaysISODate, getTodayISODate } from "@utils/date";
 import AppButton from "@atoms/AppButton";
+import AvailabilityCalendar from "./AvailabilityCalendar";
 
 const PlanTripView = ({ onSearchFlights }) => {
-  const [formData, setFormData] = useState({
+  const [formData, setFormData] = useState(() => ({
     tripType: "Return",
     ticketType: "Concessional Ticket",
     ticketCategory: "CAT C",
-    departure: "DXB",
-    destination: "JFK",
-    departingDate: "2026-06-26",
-    returningDate: "2026-06-28",
+    departure: "",
+    destination: "",
+    departingDate: addDaysISODate(1),
+    returningDate: addDaysISODate(3),
     cabinClass: "Economy",
-  });
+  }));
 
   const [airportOptions, setAirportOptions] = useState({
     departure: [],
@@ -26,6 +28,9 @@ const PlanTripView = ({ onSearchFlights }) => {
   });
 
   const [activeAirportField, setActiveAirportField] = useState(null);
+  const [activeDateField, setActiveDateField] = useState(null);
+
+  const todayDateString = getTodayISODate();
 
   const runAirportSearch = async (fieldName, value) => {
     const matchingField = PLAN_TRIP_FIELDS.find(
@@ -36,11 +41,9 @@ const PlanTripView = ({ onSearchFlights }) => {
       return;
     }
 
-    const results = await searchEmiratesAirports({
-      fieldName,
-      searchText: value,
-      originIata: fieldName === "destination" ? formData.departure : value,
-    });
+    // No text typed yet -> "browse all" Emirates-served airports instead of
+    // a ranked top-8 search result.
+    const results = await searchAirports(value, value?.trim() ? 8 : 150);
 
     setAirportOptions((previousOptions) => ({
       ...previousOptions,
@@ -73,7 +76,7 @@ const PlanTripView = ({ onSearchFlights }) => {
   const handleSelectAirport = (fieldName, airport) => {
     setFormData((previousData) => ({
       ...previousData,
-      [fieldName]: airport.iata,
+      [fieldName]: airport.code,
       ...(fieldName === "departure" ? { destination: "" } : {}),
     }));
 
@@ -92,6 +95,49 @@ const PlanTripView = ({ onSearchFlights }) => {
       tripType,
     }));
   };
+
+  const handleOpenDateField = (fieldName) => {
+    setActiveDateField(fieldName);
+  };
+
+  const handleCloseDateField = () => {
+    setActiveDateField(null);
+  };
+
+  const handleSelectAvailabilityDate = (dateString) => {
+    if (!activeDateField) {
+      return;
+    }
+
+    setFormData((previousData) => {
+      const nextData = { ...previousData, [activeDateField]: dateString };
+
+      // Keep returningDate valid if the newly picked departingDate moved past it.
+      if (
+        activeDateField === "departingDate" &&
+        previousData.returningDate &&
+        previousData.returningDate < dateString
+      ) {
+        nextData.returningDate = dateString;
+      }
+
+      return nextData;
+    });
+
+    setActiveDateField(null);
+  };
+
+  const datePopupRoute =
+    activeDateField === "returningDate"
+      ? { departure: formData.destination, destination: formData.departure }
+      : { departure: formData.departure, destination: formData.destination };
+
+  const datePopupMinDate =
+    activeDateField === "returningDate"
+      ? formData.departingDate && formData.departingDate > todayDateString
+        ? formData.departingDate
+        : todayDateString
+      : todayDateString;
 
   const handleSubmit = (event) => {
     event.preventDefault();
@@ -159,16 +205,57 @@ const PlanTripView = ({ onSearchFlights }) => {
                 ) : (
                   <div className="plan-trip-view__input-wrap">
                     <input
-                      type={field.type}
+                      type={field.type === "date" ? "text" : field.type}
                       name={field.name}
                       value={formData[field.name]}
                       onChange={handleChange}
-                      onFocus={() =>
-                        runAirportSearch(field.name, formData[field.name])
-                      }
+                      onFocus={() => {
+                        if (field.type === "date") {
+                          handleOpenDateField(field.name);
+                        } else {
+                          runAirportSearch(field.name, formData[field.name]);
+                        }
+                      }}
                       placeholder={field.placeholder}
                       autoComplete="off"
+                      readOnly={field.type === "date"}
+                      className={
+                        field.type === "date"
+                          ? "plan-trip-view__date-input"
+                          : undefined
+                      }
                     />
+
+                    {field.type === "date" && (
+                      <button
+                        type="button"
+                        className="plan-trip-view__date-icon"
+                        onClick={() => handleOpenDateField(field.name)}
+                        aria-label={`Open ${field.label.toLowerCase()} calendar`}
+                      >
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                          <rect x="3" y="5" width="18" height="16" rx="3" />
+                          <path d="M3 10h18" />
+                          <path d="M8 3v4" />
+                          <path d="M16 3v4" />
+                        </svg>
+                      </button>
+                    )}
+
+                    {field.source === "emiratesRoutes" && (
+                      <button
+                        type="button"
+                        className="plan-trip-view__airport-toggle"
+                        onClick={() =>
+                          runAirportSearch(field.name, formData[field.name])
+                        }
+                        aria-label={`Show ${field.label.toLowerCase()} options`}
+                      >
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M6 9l6 6 6-6" />
+                        </svg>
+                      </button>
+                    )}
 
                     {field.source === "emiratesRoutes" &&
                       activeAirportField === field.name && (
@@ -176,25 +263,40 @@ const PlanTripView = ({ onSearchFlights }) => {
                           {airportOptions[field.name]?.length > 0 ? (
                             airportOptions[field.name].map((airport) => (
                               <button
-                                key={`${field.name}-${airport.iata}`}
+                                key={`${field.name}-${airport.code}`}
                                 className="plan-trip-view__airport-option"
                                 type="button"
                                 onClick={() =>
                                   handleSelectAirport(field.name, airport)
                                 }
                               >
-                                <strong>{airport.iata}</strong>
-                                <span>{airport.city || airport.name}</span>
-                                <small>{airport.country}</small>
+                                <strong>{airport.code}</strong>
+                                <span>{airport.name}</span>
+                                <small>
+                                  {[airport.city, airport.country]
+                                    .filter(Boolean)
+                                    .join(", ")}
+                                </small>
                               </button>
                             ))
                           ) : (
                             <div className="plan-trip-view__airport-empty">
-                              No Emirates route options found
+                              No airports found
                             </div>
                           )}
                         </div>
                       )}
+
+                    {field.type === "date" && activeDateField === field.name && (
+                      <AvailabilityCalendar
+                        departure={datePopupRoute.departure}
+                        destination={datePopupRoute.destination}
+                        selectedDate={formData[field.name]}
+                        onSelectDate={handleSelectAvailabilityDate}
+                        minDate={datePopupMinDate}
+                        onClose={handleCloseDateField}
+                      />
+                    )}
                   </div>
                 )}
               </div>

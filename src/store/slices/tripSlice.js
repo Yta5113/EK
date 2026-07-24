@@ -2,7 +2,8 @@ import { createSlice } from "@reduxjs/toolkit";
 
 const initialState = {
   searchDetails: null,
-  selectedFlight: null,
+  selectedFlightLegs: [],
+  currentSelectionLeg: "outbound",
   flightOptions: [],
   isLoading: false,
   error: null,
@@ -15,12 +16,29 @@ const tripSlice = createSlice({
     setSearchDetails: (state, action) => {
       state.searchDetails = action.payload;
     },
-    setSelectedFlight: (state, action) => {
-      state.selectedFlight = action.payload;
+    addFlightLeg: (state, action) => {
+      const leg = action.payload;
+      const existingIndex = state.selectedFlightLegs.findIndex(
+        (existingLeg) => existingLeg.legType === leg.legType
+      );
+
+      if (existingIndex >= 0) {
+        state.selectedFlightLegs[existingIndex] = leg;
+      } else {
+        state.selectedFlightLegs.push(leg);
+      }
+    },
+    setCurrentSelectionLeg: (state, action) => {
+      state.currentSelectionLeg = action.payload;
+    },
+    resetFlightSelection: (state) => {
+      state.selectedFlightLegs = [];
+      state.currentSelectionLeg = "outbound";
     },
     clearTripSearch: (state) => {
       state.searchDetails = null;
-      state.selectedFlight = null;
+      state.selectedFlightLegs = [];
+      state.currentSelectionLeg = "outbound";
     },
     setFlightOptions: (state, action) => {
       state.flightOptions = action.payload;
@@ -36,7 +54,9 @@ const tripSlice = createSlice({
 
 export const {
   setSearchDetails,
-  setSelectedFlight,
+  addFlightLeg,
+  setCurrentSelectionLeg,
+  resetFlightSelection,
   clearTripSearch,
   setFlightOptions,
   setTripLoading,
@@ -44,7 +64,8 @@ export const {
 } = tripSlice.actions;
 
 export const selectSearchDetails = (state) => state.trip.searchDetails;
-export const selectSelectedFlight = (state) => state.trip.selectedFlight;
+export const selectSelectedFlightLegs = (state) => state.trip.selectedFlightLegs;
+export const selectCurrentSelectionLeg = (state) => state.trip.currentSelectionLeg;
 export const selectFlightOptions = (state) => state.trip.flightOptions;
 export const selectTripLoading = (state) => state.trip.isLoading;
 export const selectTripError = (state) => state.trip.error;

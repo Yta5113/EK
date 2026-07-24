@@ -5,7 +5,7 @@ import { CHECKOUT_TEXT } from "@config/resourceMap";
 import { setActiveView } from "@store/slices/appSlice";
 import {
   selectSearchDetails,
-  selectSelectedFlight,
+  selectSelectedFlightLegs,
 } from "@store/slices/tripSlice";
 import {
   setCheckoutDetails,
@@ -27,7 +27,7 @@ const INITIAL_FORM_DATA = {
 const CheckoutView = () => {
   const dispatch = useDispatch();
   const searchDetails = useSelector(selectSearchDetails);
-  const selectedFlight = useSelector(selectSelectedFlight);
+  const selectedFlightLegs = useSelector(selectSelectedFlightLegs);
 
   const [formData, setFormData] = useState(INITIAL_FORM_DATA);
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -60,7 +60,7 @@ const CheckoutView = () => {
     try {
       const response = await createBooking({
         searchDetails,
-        selectedFlight,
+        flightLegs: selectedFlightLegs,
         checkoutDetails: formData,
       });
 
@@ -74,7 +74,7 @@ const CheckoutView = () => {
     }
   };
 
-  if (!selectedFlight) {
+  if (!selectedFlightLegs || selectedFlightLegs.length === 0) {
     return (
       <section className="checkout-view">
         <div className="checkout-view__empty">
@@ -118,47 +118,52 @@ const CheckoutView = () => {
         </p>
       </div>
 
-      <div className="checkout-view__summary">
-        <div className="checkout-view__summary-header">
-          <span className="checkout-view__emirates-mark" />
-          <div>
-            <strong>{selectedFlight.flightNumber}</strong>
-            <p>{selectedFlight.aircraft}</p>
+      {selectedFlightLegs.map((leg) => (
+        <div className="checkout-view__summary" key={leg.legType}>
+          <div className="checkout-view__summary-header">
+            <span className="checkout-view__emirates-mark" />
+            <div>
+              <strong>
+                {leg.legType === "return" ? "Return" : "Outbound"} ·{" "}
+                {leg.flightNumber}
+              </strong>
+              <p>{leg.aircraft}</p>
+            </div>
+          </div>
+
+          <div className="checkout-view__summary-grid">
+            <div className="checkout-view__summary-item">
+              <span>Departure</span>
+              <strong>{leg.departure}</strong>
+            </div>
+
+            <div className="checkout-view__summary-item">
+              <span>Destination</span>
+              <strong>{leg.destination}</strong>
+            </div>
+
+            <div className="checkout-view__summary-item">
+              <span>Depart Time</span>
+              <strong>{leg.departTime}</strong>
+            </div>
+
+            <div className="checkout-view__summary-item">
+              <span>Arrive Time</span>
+              <strong>{leg.arriveTime}</strong>
+            </div>
+
+            <div className="checkout-view__summary-item">
+              <span>Cabin Class</span>
+              <strong>{searchDetails?.cabinClass}</strong>
+            </div>
+
+            <div className="checkout-view__summary-item">
+              <span>Ticket Category</span>
+              <strong>{searchDetails?.ticketCategory}</strong>
+            </div>
           </div>
         </div>
-
-        <div className="checkout-view__summary-grid">
-          <div className="checkout-view__summary-item">
-            <span>Departure</span>
-            <strong>{searchDetails?.departure}</strong>
-          </div>
-
-          <div className="checkout-view__summary-item">
-            <span>Destination</span>
-            <strong>{searchDetails?.destination}</strong>
-          </div>
-
-          <div className="checkout-view__summary-item">
-            <span>Depart Time</span>
-            <strong>{selectedFlight.departTime}</strong>
-          </div>
-
-          <div className="checkout-view__summary-item">
-            <span>Arrive Time</span>
-            <strong>{selectedFlight.arriveTime}</strong>
-          </div>
-
-          <div className="checkout-view__summary-item">
-            <span>Cabin Class</span>
-            <strong>{searchDetails?.cabinClass}</strong>
-          </div>
-
-          <div className="checkout-view__summary-item">
-            <span>Ticket Category</span>
-            <strong>{searchDetails?.ticketCategory}</strong>
-          </div>
-        </div>
-      </div>
+      ))}
 
       <form className="checkout-view__card" onSubmit={handleSubmit}>
         <h2 className="checkout-view__form-title">
