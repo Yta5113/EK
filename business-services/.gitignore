@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+.DS_Store
+
+venv/
+__pycache__/
+*.pyc
+
+# Source documents may contain confidential company data (e.g. HR/staff
+# travel policy PDFs). Only the distilled staff_travel_knowledge.json is
+# committed; keep original source PDFs out of version control.
+data/source-documents/*.pdf
+
+graphify-out/
+**/graphify-out/
